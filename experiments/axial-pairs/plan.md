@@ -47,3 +47,19 @@ Census: four 5-minute slots a day; a *whale day* has a whale in 2 or more minute
 - **No vote:** windows of 2 and 10 min; listeners whose sep was already closing over the 120 s before t0; ends 0 to 15 s; the old "similar train goes on" rule; the 20 other whale days alone; counts of surface silences.
 
 **Limits.** No bearing or range; a dive line is not an individual; no human has listened to this source; a null bounds this site and group days only. Honest odds: abstain 25%, undecided 45%, a verdict 30%.
+
+---
+
+## Amendment 1, 2026-12-24, before any score
+
+No listener outcome has been computed on any day, and no day of 2023 or later has been turned into dives. The design role (Fable 5.2) set these terms; the text above is unchanged.
+
+**What happened.** The first tracker (v1) fails gate 1. Of 40 uncut copies 18 return as one dive with the end within 60 s (45%, limit 80%), 8 are not found, 31 show no false second dive (77.5%, limit 95%). Eleven of the 32 found end 61 to 1,043 s early and still count as whole. Of the first 5 copies cut on one hydrophone 2 are not found and none of the other 3 is refused (limit 18 of 20). Gate 2 passes at its limit: 16 of 20 ends confirmed by both of two model judges who saw pictures only, 1 of 20 mid-dive moments called an end.
+
+**One repair.** Allowed: the tracker (search along a line already found, at one fixed threshold; placing of ends; joining; removal of ghost dives) and the own-train rule. Not allowed: the planting method, host days, pool of 97 source dives, any choice of plants by loudness, the blind threshold of 6. Tuning uses the v1 plants (seeds 100 to 139) only. The code is then frozen by commit, and all gates run **once**: gate 1 on a new draw (seed 20261231), gate 2 on new pictures with the same limits, and gate 1b. Sources can repeat between the two draws, delays and times do not. Any limit missed: abstain, no second repair, and 2023 onward stays unscored under this plan.
+
+**Gate 1, new wording.** A copy never found makes no event and only weakens the test (gate 3 already multiplies the dose by the found share), so it gets its own limit. v1 fails the new wording too. Stop unless: (i) at least 60% of uncut copies are found; (ii) of the found, 80% return as one dive with the end within 60 s; (iii) no false second whale in 95% of all copies; (iv) at least 15 of 20 cut copies are found, and 90% of the found are refused; (v) at most 20% of the found uncut copies are refused.
+
+**Gate 1b, does one whale's end make the program lose another?** 150 copies planted on 2022 days, each running from at least 300 s before a real whole caller's end t0 to at least 900 s after it: 100 at a free delay (0.15 s or more from every line), 50 at 0.06 to 0.15 s from the caller's line. Control: the same copy at the same delay, shifted so that the moment falls at least 600 s before that caller's end. Counted: found copies, heard from 300 s before the moment and going on at +15 s, that are marked ended and whole within (15, 300] s. U is the one-sided 95% upper bound of the rate after ends minus the rate in mid-dive. Stop if the rate after ends exceeds 8%, or U exceeds half the points that gate 3 gives for q = 20%. "Ends sooner" then needs an interval above U, not above 0.
+
+**Corrections of the text above.** Rich days of 2023 and 2024 number 52, not about 40 (72 test days in all). "2 or more minutes" of a census slot means 2 or more of its five one-minute windows. The same-clicks check between two dives refuses a pair when more than 25% of common minutes share 35% or more of the top clicks. The noise rise compares 5-minute files, so a rise inside one file is not seen. Day edges count as gaps.
