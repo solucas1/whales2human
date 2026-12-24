@@ -44,3 +44,19 @@ sources 97
 42 2022-03-29 16 2022-02-13 2 {'L': np.float64(32.43), 'n': 67.0, 's': 35987.5, 'true': 37933.03, 'cov': np.float64(0.74), 'err': -285.33, 'pieces': 1, 'false': 0, 'whole': True, 'goes': [False, False], 'falsed': []}
 43 2022-09-15 5 2022-03-29 2 {'L': np.float64(18.02), 'n': 29.0, 's': 33703.21, 'true': 34783.88, 'cov': 0, 'err': None, 'pieces': 0, 'false': 0, 'whole': None, 'goes': None, 'falsed': []}
 44 2022-07-06 13 2022-02-13 1 {'L': np.float64(28.12), 'n': 70.0, 's': 42633.73, 'true': 44320.09, 'cov': np.float64(0.5), 'err': -590.68, 'pieces': 1, 'false': 0, 'whole': True, 'goes': [False, False], 'falsed': []}
+45 2022-03-29 1 2022-03-29 1 {'L': np.float64(68.64), 'n': 40.0, 's': 36492.43, 'true': 40610.1, 'cov': np.float64(0.11), 'err': -1043.4, 'pieces': 1, 'false': 2, 'whole': True, 'goes': [False, False], 'falsed': [-0.77, 1.33]}
+46 2022-07-13 26 2022-02-13 2 {'L': np.float64(47.34), 'n': 44.0, 's': 34493.9, 'true': 37332.89, 'cov': np.float64(0.61), 'err': -286.78, 'pieces': 1, 'false': 0, 'whole': True, 'goes': [False, False], 'falsed': []}
+47 2022-09-09 1 2022-03-29 2 {'L': np.float64(13.79), 'n': 25.0, 's': 39647.26, 'true': 40473.54, 'cov': 0, 'err': None, 'pieces': 0, 'false': 1, 'whole': None, 'goes': None, 'falsed': [0.7]}
+48 2022-07-13 27 2022-02-13 1 {'L': np.float64(34.98), 'n': 50.0, 's': 41885.96, 'true': 43983.92, 'cov': np.float64(0.77), 'err': -276.74, 'pieces': 1, 'false': 1, 'whole': True, 'goes': [False, False], 'falsed': [1.11]}
+49 2022-03-29 30 2022-03-29 1 {'L': np.float64(80.23), 'n': 60.0, 's': 48269.21, 'true': 53082.54, 'cov': np.float64(0.64), 'err': -373.51, 'pieces': 1, 'false': 1, 'whole': True, 'goes': [False, False], 'falsed': [1.41]}
+50 2022-07-13 3 2022-02-13 2 {'L': np.float64(21.98), 'n': 44.5, 's': 40261.72, 'true': 41579.52, 'cov': 0, 'err': None, 'pieces': 0, 'false': 0, 'whole': None, 'goes': None, 'falsed': []}
+51 2022-03-29 0 2022-03-29 2 {'L': np.float64(26.8), 'n': 26.0, 's': 28407.48, 'true': 30014.59, 'cov': 0, 'err': None, 'pieces': 0, 'false': 0, 'whole': None, 'goes': None, 'falsed': []}
+52 2022-02-13 4 2022-02-13 1 {'L': np.float64(22.49), 'n': 86.0, 's': 43964.15, 'true': 45312.3, 'cov': np.float64(0.78), 'err': -254.52, 'pieces': 1, 'false': 0, 'whole': True, 'goes': [False, False], 'falsed': []}
+53 2022-06-12 2 2022-03-29 1 {'L': np.float64(12.85), 'n': 31.0, 's': 25640.66, 'true': 26410.86, 'cov': 0, 'err': None, 'pieces': 0, 'false': 0, 'whole': None, 'goes': None, 'falsed': []}
+54 2022-05-03 14 2022-02-13 2 {'L': np.float64(62.22), 'n': 74.0, 's': 35764.79, 'true': 39498.05, 'cov': np.float64(0.84), 'err': -48.5, 'pieces': 1, 'false': 0, 'whole': False, 'goes': [True, False], 'falsed': []}
+55 2022-07-06 11 2022-03-29 2 {'L': np.float64(15.65), 'n': 108.0, 's': 46679.44, 'true': 47618.21, 'cov': np.float64(0.45), 'err': -339.63, 'pieces': 1, 'false': 0, 'whole': True, 'goes': [False, False], 'falsed': []}
+56 2022-07-13 15 2022-02-13 1 {'L': np.float64(27.97), 'n': 63.0, 's': 40329.93, 'true': 42007.96, 'cov': np.float64(0.61), 'err': -313.15, 'pieces': 1, 'false': 0, 'whole': True, 'goes': [False, False], 'falsed': []}
+57 2022-07-13 5 2022-03-29 1 {'L': np.float64(12.42), 'n': 49.0, 's': 52429.8, 'true': 53173.81, 'cov': np.float64(0.24), 'err': -412.1, 'pieces': 1, 'false': 0, 'whole': True, 'goes': [False, False], 'falsed': []}
+58 2022-10-14 4 2022-02-13 2 {'L': np.float64(53.53), 'n': 94.0, 's': 37455.77, 'true': 40666.83, 'cov': np.float64(0.91), 'err': -288.5, 'pieces': 1, 'false': 0, 'whole': False, 'goes': [False, True], 'falsed': []}
+59 2022-09-09 7 2022-03-29 2 {'L': np.float64(13.9), 'n': 17.0, 's': 55134.86, 'true': 55968.94, 'cov': 0, 'err': None, 'pieces': 0, 'false': 0, 'whole': None, 'goes': None, 'falsed': []}
+uncut 40 one dive, end within 60 s 0.45 | end within 60 s 0.45 | no false second 0.775 | uncut refused by own-train 0.075 | cut refused 2 of 20
