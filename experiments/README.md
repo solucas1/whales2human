@@ -54651,6 +54651,7 @@ python3 experiments/accepted-again/hour/gate.py --repair       # 3 minutes, made
 python3 experiments/accepted-again/hour/again.py --score       # half a minute
 (cd experiments/accepted-again/hour && python3 half.py)        # after the score
 (cd experiments/accepted-again && python3 widen.py)            # after the score, a minute: wider intervals
+(cd experiments/accepted-again && python3 tilt.py)             # after #2968, a minute: weights from the corrected tracks
 ```
 
 Part 1 reads 10 GB of audio into folders outside the repository, here `$A` (sound) and `$C` (clicks). About half an hour, then 15 to 25 minutes for the made-up worlds.

@@ -81,6 +81,21 @@ With only those whales too far away to be the same one, course keeps 7.9% (4.6 t
 
 Whether the likeness lasts hours or a few days this test cannot tell.
 
+### One recorder had tilted
+
+After this page was published @abarsegov [found](../experiments/adeon/lander-moved.md) that one recorder at Blake Escarpment, AMAR384, tilted by about nine degrees in autumn 2019, and followed its whales again ([#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968)). Part 1 does not use it. In part 2 it is most of the 2018-2019 season, from which the forecast learns how much weight to give earlier whales. The whales that are foretold come from other recorders and did not change. With his corrected tracks ([output](../experiments/accepted-again/tilt.txt)):
+
+| Less squared error, harder opponent | As above | Corrected tracks |
+| --- | ---: | ---: |
+| Course | 13.2% | 13.6% (8.9 to 17.2) |
+| Depth | 9.6% | 9.5% (1.5 to 19.7), widened -1.3 to 23.4% |
+| Pace | 16.6% | 17.2% (9.3 to 26.9) |
+| Course, only whales too far away to be the same one | 7.9% | 11.7% (6.0 to 15.7) |
+| Depth, the same | 1.5% | 2.6% (-2.1 to 9.7) |
+| Pace, the same | 7.1% | 7.6% (-0.1 to 18.0) |
+
+**No verdict with a vote changes.** Depth keeps 52% of its gain and is still not sure. One comparison without a vote does change: for the pace of far whales the interval now just reaches zero, so by our rule "stands" becomes "undecided". Widened it had reached zero before.
+
 ## Two sentences we correct
 
 - **"Gone after three days".** Depth, pace and vertical speed had their site average taken out over the whole table. The average likeness of all distant pairs is then about zero, or a little below, whatever the whales do. The table shows just that: [-0.03, -0.01 and -0.02](../experiments/moves-together/range-fix/hour-test.txt), all surely below 0. The row that can tell, three to ten days, exists for two of them and is [wide](../experiments/moves-together/range-fix/cause-test.txt): pace +0.04 (-0.11 to +0.21), depth +0.05 (-0.04 to +0.14). For course no average was taken out, and there the fading is real (-0.01, -0.02 to +0.01).
