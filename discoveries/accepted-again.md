@@ -100,6 +100,14 @@ After this page was published @abarsegov [found](../experiments/adeon/lander-mov
 
 For the pace of far whales, which had no vote, the lower end of the interval now lies at zero (-0.1 to 18.0), so it is no longer clear of it.
 
+### Days of other animals
+
+@lemonleks also [listed](https://github.com/DenisSergeevitch/whales2human/pull/2986) the days on which the clicks probably come from dolphins or pilot whales. Neither part knew of them. We left them out of both parts and counted again ([output](../experiments/accepted-again/other_days.txt)). Days the list leaves open stayed in.
+
+- **Part 1.** Four of its 26 days are marked, with 166 of the 2,634 pairs. Without them the shared course is +0.28 (0.14 to 0.42) instead of +0.29 (0.17 to 0.43). Both verdicts stay: it comes back from separate code, and whether it beats strangers of the same hour is undecided. The two halves of the season are now less alike, +0.10 and +0.35 instead of +0.31 and +0.29. The list marks none of the days of 2017-2018, but leaves most of them open.
+- **Part 2.** 182 of 2,436 whales to learn from and 93 of 2,554 whales in the test were heard on marked days. With the corrected tracks and without these days, course gains 13.3% (9.0 to 17.0) and pace 18.4% (9.6 to 29.2). Both stand.
+- **Depth goes back over the edge**, 9.2% (2.8 to 18.1). That is 53% of its gain, so by the plan it would "stand" again. This says nothing special about the marked days: leaving out as many days of the same recorders by lot keeps 43 to 65% of the gain, and at least half in 39% of 1,000 tries. We keep "weakened", the verdict on all the days that were planned. **The verdict on depth is not robust.** Its gain is about 9% either way.
+
 ## Two sentences we correct
 
 - **"Gone after three days".** Depth, pace and vertical speed had their site average taken out over the whole table. The average likeness of all distant pairs is then about zero, or a little below, whatever the whales do. The table shows just that: [-0.03, -0.01 and -0.02](../experiments/moves-together/range-fix/hour-test.txt), all surely below 0. The row that can tell, three to ten days, exists for two of them and is [wide](../experiments/moves-together/range-fix/cause-test.txt): pace +0.04 (-0.11 to +0.21), depth +0.05 (-0.04 to +0.14). For course no average was taken out, and there the fading is real (-0.01, -0.02 to +0.01).
