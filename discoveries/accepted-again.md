@@ -94,7 +94,11 @@ After this page was published @abarsegov [found](../experiments/adeon/lander-mov
 | Depth, the same | 1.5% | 2.2% (-2.1 to 9.0) |
 | Pace, the same | 7.1% | 7.6% (-0.1 to 18.0) |
 
-**For depth the verdict changes from "stands" to "weakened".** The plan asked for at least half of the gain: 53% was left, now it is 48%. The number itself hardly moved. It stood on the edge before, and at least half is left in 46% of redraws, before in 55%. Course and pace stand as before, so the sentence in the table of discoveries stands by the plan, which asked that two of the three stand and none fall. For the pace of far whales, which had no vote, the lower end of the interval now lies at zero (-0.1 to 18.0), so it is no longer clear of it.
+**For depth the verdict changes from "stands" to "weakened".** The plan asked for at least half of the gain: 53% was left, now it is 48%. The number itself hardly moved. It stood on the edge before, and at least half is left in 46% of redraws, before in 55%. Course and pace stand as before, so the sentence in the table of discoveries stands by the plan, which asked that two of the three stand and none fall.
+
+**One line of our own rules reads against this.** The [amendment](../experiments/accepted-again/amendment.md), which rules where it differs from the plan, says: "What 'falls' means here, exactly: at most half of the published gain is left". By that line alone depth falls (8.9% of 18.4%, half would be 9.2%), and the sentence in the table does not stand. We go by the plan's rule, which the amendment's list of changes leaves alone and which was programmed and tried on made-up worlds before the score: a "fall" needs an interval that includes zero with its upper end below half of the gain. The interval is 0.9 to 19.1%. By the line alone "weakened", which the amendment keeps, could never occur. The forecast beats partners from wrong days in all 2,000 matchings (p .0005). The amendment also warns that "weakened" is no proof that something is left, and widened the interval reaches zero (-1.9 to 22.7%).
+
+For the pace of far whales, which had no vote, the lower end of the interval now lies at zero (-0.1 to 18.0), so it is no longer clear of it.
 
 ## Two sentences we correct
 
