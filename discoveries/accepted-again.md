@@ -4,7 +4,7 @@ Several findings on [the front page](../README.md#discoveries-so-far) rest on on
 
 - **Whales that hunt at the same time still go the same way.** Our tracks give **+0.29** (0.17 to 0.43), the published ones +0.33, and +0.21 on the same 26 days. Here 1 is always the same way and 0 is no relation. So the finding is not a product of the author's programs.
 - **We could not show that it is more than a habit of the place at that hour.** Whales of *other* days, 3 to 15 days away but at the same hour, are nearly as alike: +0.20 beside +0.25. This test misses a true finding about half the time, so it stays **undecided**.
-- **Whales heard 12 to 90 minutes earlier still foretell the next one**, also when each stay of the recorder is compared with its own average: 13% less squared error for course and 17% for pace. **For depth 10% is left of 18%, and with a fairer interval even that is not sure.**
+- **Whales heard 12 to 90 minutes earlier still foretell the next one**, also when each stay of the recorder is compared with its own average: 13% less squared error for course and 17% for pace. **For depth 10% is left of 18%, and with a fairer interval even that is not sure.** With the [tilt of one recorder](#one-recorder-had-tilted) corrected it is 9%, less than half of the gain.
 - **"Gone after three days" is shown for course only.** For depth, pace and going up or down the published calculation gives about zero for distant days whether or not anything is left.
 
 Nothing here says that whales listen to each other. Owner @solucas1, with Claude Code agents. [#2725](https://github.com/DenisSergeevitch/whales2human/pull/2725). An audit of [shared course](shared-course.md) and [an hour, not a moment](shared-hour.md) by @abarsegov, who found both and published everything needed to check them. **Same recordings, no new whales, all outcomes known before in their published form.** [Plan](../experiments/accepted-again/plan.md), [two amendments before the score](../experiments/accepted-again/amendment.md). One Claude agent designed it, others carried it out, and a separate Claude agent recounted the main numbers with its own programs and corrected this page before it was published. The widened intervals came later.
@@ -71,7 +71,7 @@ The published forecast had to beat "what is usual at the site", one average over
 | Depth, 787 whales | 18.2% | **9.6% (1.7 to 19.7)** | 53% |
 | Pace, 1,503 whales | 15.4% | **16.6% (9.4 to 25.4)** | 108% |
 
-All three stand by the plan, which asked for at least half of the gain and for more than whales of wrong days give (p .0005 each). **Depth passes by a hair, and we do not rely on it.** Widened as above, its interval is -1.1 to 23.3% and reaches zero. Course keeps 7.5 to 17.9% and pace 7.0 to 28.5%. When the weeks are drawn again, depth keeps half of its gain in only 55% of draws. Taking the hour out in full, instead of by a fitted weight, leaves 8.4%, less than half.
+All three stand by the plan, which asked for at least half of the gain and for more than whales of wrong days give (p .0005 each). **Depth passes by a hair, and we do not rely on it.** With one recorder's tilt corrected it [no longer passes](#one-recorder-had-tilted). Widened as above, its interval is -1.1 to 23.3% and reaches zero. Course keeps 7.5 to 17.9% and pace 7.0 to 28.5%. When the weeks are drawn again, depth keeps half of its gain in only 55% of draws. Taking the hour out in full, instead of by a fitted weight, leaves 8.4%, less than half.
 
 **What made the opponent harder is the stays' averages. The hour took almost nothing out,** because whales of other days at the same hour say almost nothing here (correlation -0.04 for course, +0.12 for depth, +0.02 for pace). For 32%, 35% and 11% of the whales there were too few others at that hour.
 
@@ -83,18 +83,18 @@ Whether the likeness lasts hours or a few days this test cannot tell.
 
 ### One recorder had tilted
 
-After this page was published @abarsegov [found](../experiments/adeon/lander-moved.md) that one recorder at Blake Escarpment, AMAR384, tilted by about nine degrees in autumn 2019, and followed its whales again ([#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968)). Part 1 does not use it. In part 2 it is most of the 2018-2019 season, from which the forecast learns how much weight to give earlier whales. The whales that are foretold come from other recorders and did not change. With his corrected tracks ([output](../experiments/accepted-again/tilt.txt)):
+After this page was published @abarsegov [found](../experiments/adeon/lander-moved.md) that one recorder at Blake Escarpment, AMAR384, tilted by nine to ten degrees in autumn 2019, @lemonleks found a second tilt of eight degrees on 5 November, and the whales were followed again ([#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968)). Part 1 does not use this recorder. In part 2 it is most of the 2018-2019 season, from which the forecast learns how much weight to give earlier whales. The whales that are foretold come from other recorders and did not change. With the corrected tracks ([output](../experiments/accepted-again/tilt.txt)):
 
 | Less squared error, harder opponent | As above | Corrected tracks |
 | --- | ---: | ---: |
-| Course | 13.2% | 13.6% (8.9 to 17.2) |
-| Depth | 9.6% | 9.5% (1.5 to 19.7), widened -1.3 to 23.4% |
-| Pace | 16.6% | 17.2% (9.3 to 26.9) |
-| Course, only whales too far away to be the same one | 7.9% | 11.7% (6.0 to 15.7) |
-| Depth, the same | 1.5% | 2.6% (-2.1 to 9.7) |
+| Course | 13.2% | 13.0% (8.8 to 16.4) |
+| Depth | 9.6% | **8.9% (0.9 to 19.1)**, widened -1.9 to 22.7% |
+| Pace | 16.6% | 17.2% (9.3 to 26.7) |
+| Course, only whales too far away to be the same one | 7.9% | 11.1% (5.7 to 14.7) |
+| Depth, the same | 1.5% | 2.2% (-2.1 to 9.0) |
 | Pace, the same | 7.1% | 7.6% (-0.1 to 18.0) |
 
-**No verdict with a vote changes.** Depth keeps 52% of its gain and is still not sure. One comparison without a vote does change: for the pace of far whales the interval now just reaches zero, so by our rule "stands" becomes "undecided". Widened it had reached zero before.
+**For depth the verdict changes from "stands" to "weakened".** The plan asked for at least half of the gain: 53% was left, now it is 48%. The number itself hardly moved. It stood on the edge before, and at least half is left in 46% of redraws, before in 55%. Course and pace stand as before, so the sentence in the table of discoveries stands by the plan, which asked that two of the three stand and none fall. For the pace of far whales, which had no vote, the lower end of the interval now lies at zero (-0.1 to 18.0), so it is no longer clear of it.
 
 ## Two sentences we correct
 

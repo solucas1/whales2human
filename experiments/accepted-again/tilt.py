@@ -2,7 +2,7 @@
 
     python tilt.py          (from this folder; needs ../lander-moved/tables/development-whales.csv of #2968)
 
-AMAR384 tilted in autumn 2019. It is in the learning table only (2018-2019), so only the weights can change; the
+AMAR384 tilted in autumn 2019, twice. It is in the learning table only (2018-2019), so only the weights can change; the
 whales that are foretold (2017-2018 and 2019-2020) are the same rows as before. Same arithmetic as hour/again.py.
 """
 import hashlib
@@ -11,7 +11,7 @@ import numpy as np
 from widen import again, grouped, show
 
 NEW = Path(__file__).resolve().parents[1] / "lander-moved" / "tables"
-NEW_SUM = "dbd862edf3b6d3e7942e819811a20dd1345dba2a94364692213532724ebca08f"
+NEW_SUM = "6eacccfc616426fa2e80d4f6a7121a37391b727e5c51ef401769be4475b5e50f"
 
 
 def tables(corrected):
@@ -22,6 +22,27 @@ def tables(corrected):
     learn = again.load("development")
     again.TABLES, again.SUMS = old, sums
     return {"development": learn, "test": test}
+
+
+def vote(t, m):
+    """The verdict of the plan and its amendment, the same calls as in again.score, and how sure "at least half" is, as in half.py."""
+    names, found = ("development", "test"), []
+    for options in ({}, {"centre": "velocity"}) if m == "course" else ({},):
+        sides = [again.Side(t[n], m, **options) for n in names]
+        values = [t[n][m][s.rows][:, None] for n, s in zip(names, sides)]
+        r = again.steps(*sides, *values)
+        week = np.asarray(sides[1].t["week"])[sides[1].scored]
+        g0, g2 = (float(again.gain(r[k]["error"], r[k]["square"])[0]) for k in ("G0", "G2"))
+        low, high = again.interval(r["G2"]["error"], r["G2"]["square"], week)
+        p = again.wrong_day_p(*sides, *values, again.stand_ins(*sides), r["a"], 2000)[0][0]
+        found.append(again.repaired(g0, g2, float(low[0]), float(high[0]), p))
+        if not options:
+            number = np.unique(week, return_inverse=True)[1]
+            n = number.max() + 1
+            w = np.random.default_rng(1).multinomial(n, np.full(n, 1 / n), size=10000)
+            a, b = (1 - (w @ np.bincount(number, r[k]["error"][:, 0], n)) / (w @ np.bincount(number, r[k]["square"][:, 0], n)) for k in ("G0", "G2"))
+            print(f"    {g2 / g0:.1%} of the gain left, at least half in {(b >= a / 2).mean():.0%} of redraws of weeks; against wrong days p {p:.4f}")
+    print(f"    VERDICT {min(found, key=again.ORDER.index).upper()}")
 
 
 if __name__ == "__main__":
@@ -40,3 +61,5 @@ if __name__ == "__main__":
                 low, high = again.interval(r["G2"]["error"], r["G2"]["square"], week)
                 print(f"    as in again.py, weeks drawn: harder opponent {gains['G2']:.1%} ({low[0]:.1%} to {high[0]:.1%})")
                 show("    by widen.py", *grouped(week, (r["G2"]["square"] - r["G2"]["error"])[:, 0], r["G2"]["square"][:, 0]))
+                if not far and m != "vertical_speed":
+                    vote(t, m)
