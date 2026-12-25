@@ -1,0 +1,10 @@
+Program, other moments of the same encounter, 15 min or more from the call
+  87 encounters, 26 whales leave after the calls, 12.9 are usual, so the caller would dive after 15% of the calls
+  beyond the first: 7 seen, 2.2 usual, 3.8 with a diving caller (95 of 100 draws 0 to 8), p = 0.1045
+Program, only quarter hours that end before the call
+  87 encounters, 26 whales leave after the calls, 11.9 are usual, so the caller would dive after 16% of the calls
+  beyond the first: 7 seen, 2.4 usual, 3.9 with a diving caller (95 of 100 draws 1 to 8), p = 0.0957
+Blind look, the other pictures of all encounters
+  87 encounters, 36 whales leave after the calls, 12.0 are usual, so the caller would dive after 28% of the calls
+  beyond the first: 12 seen, 1.0 usual, 4.0 with a diving caller (95 of 100 draws 1 to 9), p = 0.0017
+Pictures by number of lines, 0, 1, 2 ...: after calls [63, 15, 6, 3] after other moments [76, 10, 1]
