@@ -96,6 +96,16 @@ After this page was published @abarsegov [found](../experiments/adeon/lander-mov
 
 **For depth the verdict changes from "stands" to "weakened".** The plan asked for at least half of the gain: 53% was left, now it is 48%. The number itself hardly moved. It stood on the edge before, and at least half is left in 46% of redraws, before in 55%. Course and pace stand as before, so the sentence in the table of discoveries stands by the plan, which asked that two of the three stand and none fall.
 
+**It depends on how the recorders lay.** @abarsegov ran our program on two more versions of the tracks. We read the outputs and applied the rule to them, but did not follow the whales again ourselves.
+
+| Depth, harder opponent | Less squared error | Of the gain left | Verdict by the plan |
+| --- | ---: | ---: | --- |
+| Corrected tracks, one water depth for the site | 8.9% (0.9 to 19.1) | 48% | **weakened** |
+| [Shape and lean of the recorders](../experiments/lander-moved/scores/other-shape/again/accepted-again-hour.txt) by @lemonleks | 8.5% (-0.8 to 19.3) | 46% | undecided |
+| [Water depth](../experiments/lander-moved/scores/listed-depths/accepted-again-hour.txt) as the archive lists it for each recorder | 9.9% (2.0 to 19.6) | 72% | stands |
+
+The size is 9 or 10% each time, the verdict is a different one each time. In the last row more is left because the published gain is smaller there, 13.7% and not 18.4%. That row puts one recorder 32 m deeper than its neighbour. Two measurements speak against so much: [9 m by the sound itself](../experiments/adeon/lander-moved.md#how-deep-is-the-water) and [5 m (-3 to 14)](https://github.com/DenisSergeevitch/whales2human/pull/2968#issuecomment-8075951970) by @GusevV1987. So we keep "weakened". Course and pace stand in all three.
+
 **One line of our own rules reads against this.** The [amendment](../experiments/accepted-again/amendment.md), which rules where it differs from the plan, says: "What 'falls' means here, exactly: at most half of the published gain is left". The last line of our [first output](../experiments/accepted-again/hour/score.txt) says the same. By that line alone depth falls (8.9% of 18.4%, half would be 9.2%), and the sentence in the table does not stand. We go by the plan's rule, which the amendment's list of changes leaves alone and which was programmed and tried on made-up worlds before the score: a "fall" needs an interval that includes zero with its upper end below half of the gain. The interval is 0.9 to 19.1%. The program now prints this rule, the first output stays as it was. By the line alone "weakened", which the amendment keeps, could never occur. The forecast beats partners from wrong days in all 2,000 matchings (p .0005). The amendment also warns that "weakened" is no proof that something is left, and widened the interval reaches zero (-1.9 to 22.7%).
 
 For the pace of far whales, which had no vote, the lower end of the interval now lies at zero (-0.1 to 18.0), so it is no longer clear of it.
