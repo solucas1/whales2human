@@ -85,7 +85,7 @@ Whether the likeness lasts hours or a few days this test cannot tell.
 
 ### One recorder had tilted
 
-After this page was published @abarsegov [found](../experiments/adeon/lander-moved.md) that one recorder at Blake Escarpment, AMAR384, tilted by nine to ten degrees in autumn 2019, @lemonleks found a second tilt of eight degrees on 5 November, and the whales were followed again ([#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968)). Part 1 does not use this recorder. In part 2 it is most of the 2018-2019 season, from which the forecast learns how much weight to give earlier whales. The whales that are foretold come from other recorders and did not change. With the corrected tracks ([output](../experiments/accepted-again/tilt.txt)):
+After this page was published @abarsegov [found](../experiments/adeon/lander-moved.md) that one recorder at Blake Escarpment, AMAR384, tilted by nine to ten degrees in autumn 2019, @lemonleks found a second tilt of eight degrees on 5 November, and the whales were followed again ([#2968](https://github.com/DenisSergeevitch/whales2human/pull/2968)). This section and the next were added in [#3650](https://github.com/DenisSergeevitch/whales2human/pull/3650). Part 1 does not use this recorder. In part 2 it is most of the 2018-2019 season, from which the forecast learns how much weight to give earlier whales. The whales that are foretold come from other recorders and did not change. With the corrected tracks ([output](../experiments/accepted-again/tilt.txt)):
 
 | Less squared error, harder opponent | As above | Corrected tracks |
 | --- | ---: | ---: |
