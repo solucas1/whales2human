@@ -399,7 +399,7 @@ def score(made_up):
         print(f"\nREADME sentence, {rule} (course, depth, pace: {', '.join(votes)}): "
               + ("stands" if votes.count("stands") >= 2 and "falls" not in votes else "does not stand as written"))
     # Changed on 2026-12-25. score.txt, printed before, ends with a looser sentence: "at most half of the published gain is left".
-    print("\"Falls\" means: the interval includes 0 and its upper end is below half of the published gain. It does not mean \"no memory\".")
+    print("\"Falls\" means: the interval includes 0 and its upper end is below half of the published gain, or it is above 0 with that upper end and does not beat wrong days. It does not mean \"no memory\".")
 
 
 if __name__ == "__main__":

@@ -5,7 +5,6 @@
 AMAR384 tilted in autumn 2019, twice. It is in the learning table only (2018-2019), so only the weights can change; the
 whales that are foretold (2017-2018 and 2019-2020) are the same rows as before. Same arithmetic as hour/again.py.
 """
-import hashlib
 from pathlib import Path
 import numpy as np
 from widen import again, grouped, show
@@ -52,9 +51,10 @@ def forecast(t):
             sides = [again.Side(t[n], m, far) for n in ("development", "test")]
             r = again.steps(*sides, *(t[n][m][s.rows][:, None] for n, s in zip(("development", "test"), sides)))
             week = np.asarray(sides[1].t["week"])[sides[1].scored]
-            gains = {k: float(again.gain(r[k]["error"], r[k]["square"])[0]) for k in ("G0", "G2")}
+            gains = {k: float(again.gain(r[k]["error"], r[k]["square"])[0]) for k in ("G0", "G1", "G2")}
             print(f"{m}{', only whales too far to be the same' if far else ''}: weight {r['G0']['w'][0]:.2f}, {sides[0].scored.sum()} whales learned from; "
                   f"published opponent {gains['G0']:.1%}, harder opponent {gains['G2']:.1%}, {gains['G2'] / gains['G0']:.0%} of the gain left")
+            print(f"    with each stay's own average alone {gains['G1']:.1%}; weight of the hour {float(np.ravel(r['a'])[0]):.2f}")
             low, high = again.interval(r["G2"]["error"], r["G2"]["square"], week)
             print(f"    as in again.py, weeks drawn: harder opponent {gains['G2']:.1%} ({low[0]:.1%} to {high[0]:.1%})")
             show("    by widen.py", *grouped(week, (r["G2"]["square"] - r["G2"]["error"])[:, 0], r["G2"]["square"][:, 0]))

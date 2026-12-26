@@ -55,8 +55,9 @@ def by_chance(t, kinds, draws=1000):
 
 if __name__ == "__main__":
     kinds = marked()
-    for number in ("705", "501", "508"):
-        print(f"AMAR{number} in the list:", ", ".join(f"{sum(k[0] == number and v == kind for k, v in kinds.items())} days {kind or 'left open'}" for kind in ("sperm", "other", "")))
+    for name in ("BLE2019-705", "BLE2017-501", "BLE2018-508"):
+        found = [r["kind"] for r in csv.DictReader(LIST.open()) if r["recorder"] == name]
+        print(f"{name} in the list:", ", ".join(f"{found.count(kind)} days {kind or 'left open'}" for kind in ("sperm", "other", "")))
     dates = {p.name.split(".")[1][:8] for p in Path(sys.argv[1]).glob("AMAR705.*.npz")}
     keep = {d for d in dates if kinds.get(("705", d)) != "other"}
     print("\nPART 1, AMAR705 without", ", ".join(sorted(dates - keep)))

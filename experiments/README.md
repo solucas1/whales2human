@@ -54651,7 +54651,7 @@ python3 experiments/accepted-again/hour/gate.py --repair       # 3 minutes, made
 python3 experiments/accepted-again/hour/again.py --score       # half a minute
 (cd experiments/accepted-again/hour && python3 half.py)        # after the score
 (cd experiments/accepted-again && python3 widen.py)            # after the score, a minute: wider intervals
-(cd experiments/accepted-again && python3 tilt.py)             # after #2968, a minute: weights from the corrected tracks
+(cd experiments/accepted-again && python3 tilt.py)             # after #2968, two minutes: weights from the corrected tracks
 (cd experiments/accepted-again && python3 other_days.py $C/705) # after #2986, 8 minutes: both parts without the days of other animals; needs the clicks of part 1
 ```
 
