@@ -57,6 +57,8 @@ The plan asked for p below .05 and for two stricter tests by days. **All three f
 
 The published control took strangers from any other day at any hour, and they score about 0 (-0.01 with our tracks). It could not see this rival. The author had looked another way: whales of different days at the same phase of the daily tide (23.93 hours) gave -0.01 in this season and +0.10 (p .01) in 2017-2018, so that daily tides [are not ruled out](../theories/failed/tide-carries-whales.md) there. For depth and pace the clock was tested directly. That test pools all days. Ours asks about days 3 to 15 apart.
 
+> **Later, for a habit that is the same every year: not the main cause.** Laid on one compass, whales of *other years* at the same hour do not go the same way: 0.00 (−0.03 to 0.04) beside +0.23 for two whales of one recording ([page](way-of-the-place.md), 26 December 2026). What our test left undecided, days 3 to 15 apart in 2019-2020, stays undecided. By velocity on the tracks of that page there is no sign of a likeness, +0.02 (−0.16 to 0.30) beside +0.14 for two whales of one recording in that season ([output](../experiments/place-hour/near-days.txt)).
+
 **Our test is close to one comparison of two days.** 26 June and 6 July 2020 carry 71% of its weight, and each is the other's largest source of strangers.
 
 Looked at after the score: the likeness of same-hour strangers within 15 days is itself uncertain (+0.19, -0.18 to +0.30). It is gone for strangers more than 15 days away, so a fixed daily habit of the place is not what we see. It could be chance on few days.
@@ -87,7 +89,7 @@ After this page was published @abarsegov [found](../experiments/adeon/lander-mov
 
 | Less squared error, harder opponent | As above | Corrected tracks |
 | --- | ---: | ---: |
-| Course | 13.2% | 13.0% (8.8 to 16.4) |
+| Course | 13.2% | 13.0% (8.8 to 16.5) |
 | Depth | 9.6% | **8.9% (0.9 to 19.1)**, widened -1.9 to 22.7% |
 | Pace | 16.6% | 17.2% (9.3 to 26.7) |
 | Course, only whales too far away to be the same one | 7.9% | 11.1% (5.7 to 14.7) |
@@ -96,7 +98,7 @@ After this page was published @abarsegov [found](../experiments/adeon/lander-mov
 
 **For depth the verdict changes from "stands" to "weakened".** The plan asked for at least half of the gain: 53% was left, now it is 48%. The number itself hardly moved. With each stay's own average alone 10.4% would be left, which is 57%. The hour of the day takes off the last 1.5 points, before 1.2, and that brings it below half. So for depth the sentence above, that the hour took almost nothing out, is too strong. It stood on the edge before, and at least half is left in 46% of redraws, before in 55%. Course and pace stand as before, so the sentence in the table of discoveries stands by the plan, which asked that two of the three stand and none fall.
 
-**It depends on how the recorders lay.** @abarsegov ran our program on two more versions of the tracks. We read the outputs and applied the rule to them, but did not follow the whales again ourselves.
+**It depends on how the recorders lay.** @abarsegov ran our program on two more versions of the tracks. We read the outputs and applied the rule to them, but did not follow the whales again ourselves. Both were made before a jump in the bearings of this recorder was put right on 26 December, which moves no depth.
 
 | Depth, harder opponent | Less squared error | Of the gain left | Verdict by the plan |
 | --- | ---: | ---: | --- |
@@ -115,7 +117,7 @@ Going up or down, also without a vote, gives 3.8% (1.7 to 7.2) where it was 4.5%
 @lemonleks also [listed](https://github.com/DenisSergeevitch/whales2human/pull/2986) the days on which the clicks probably come from dolphins or pilot whales. Neither part knew of them. We left them out of both parts and counted again ([output](../experiments/accepted-again/other_days.txt)). Days the list leaves open stayed in, and so did 62 whales of part 2 on days it does not hold.
 
 - **Part 1.** Four of its 26 days are marked, with 166 of the 2,634 pairs. Without them the shared course is +0.28 (0.14 to 0.42) instead of +0.29 (0.17 to 0.43). Both verdicts stay: it comes back from separate code, and whether it beats strangers of the same hour is undecided. The two halves of the season are now less alike, +0.10 and +0.35 instead of +0.31 and +0.29. The list leaves all 62 days of 2017-2018 open.
-- **Part 2.** 182 of 2,436 whales to learn from and 93 of 2,554 whales in the test were heard on marked days. With the corrected tracks and without these days, course gains 13.3% (9.0 to 17.0) and pace 18.4% (9.6 to 29.2). Both stand.
+- **Part 2.** 182 of 2,436 whales to learn from and 93 of 2,554 whales in the test were heard on marked days. With the corrected tracks and without these days, course gains 13.4% (9.0 to 17.1) and pace 18.4% (9.6 to 29.2). Both stand.
 - **Depth goes back over the edge**, 9.2% (2.8 to 18.1). That is 53% of its gain, so by the plan it would "stand" again. Widened, its interval is then clear of zero too (0.8 to 20.8%). This says nothing special about the marked days: leaving out as many days of the same recorders by lot keeps 43 to 65% of the gain, and at least half in 39% of 1,000 tries. We keep "weakened", the verdict on all the days that were planned. **The verdict on depth is not robust.** Its gain is about 9% either way.
 
 ## Two sentences we correct

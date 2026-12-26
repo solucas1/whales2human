@@ -10,7 +10,7 @@ import numpy as np
 from widen import again, grouped, show
 
 NEW = Path(__file__).resolve().parents[1] / "lander-moved" / "tables"
-NEW_SUM = "6eacccfc616426fa2e80d4f6a7121a37391b727e5c51ef401769be4475b5e50f"
+NEW_SUM = "f64d631a2ef64fd1477257272aa0480a814972b9f8f833e817a42ab45cc5c32c"
 
 
 def tables(corrected):

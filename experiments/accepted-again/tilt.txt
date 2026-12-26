@@ -40,11 +40,11 @@ pace, only whales too far to be the same: weight 0.18, 917 whales learned from; 
     by widen.py: +0.071 (+0.005 to +0.162); 34 units, like 8.2 equal ones; widened (-0.030 to +0.210), lower end over five seeds -0.031 to -0.029
 
 WEIGHTS LEARNED FROM THE CORRECTED TRACKS (#2968): 2436 whales, 2029 of them on AMAR384
-course: weight 0.57, 690 whales learned from; published opponent 13.1%, harder opponent 13.0%, 99% of the gain left
-    with each stay's own average alone 13.1%; weight of the hour -0.35
-    as in again.py, weeks drawn: harder opponent 13.0% (8.8% to 16.4%)
-    by widen.py: +0.130 (+0.089 to +0.164); 50 units, like 6.9 equal ones; widened (+0.076 to +0.174), lower end over five seeds +0.075 to +0.077
-    99.4% of the gain left, at least half in 100% of redraws of weeks; against wrong days p 0.0005
+course: weight 0.57, 690 whales learned from; published opponent 13.1%, harder opponent 13.0%, 100% of the gain left
+    with each stay's own average alone 13.1%; weight of the hour -0.44
+    as in again.py, weeks drawn: harder opponent 13.0% (8.8% to 16.5%)
+    by widen.py: +0.130 (+0.089 to +0.165); 50 units, like 6.9 equal ones; widened (+0.075 to +0.175), lower end over five seeds +0.075 to +0.077
+    99.6% of the gain left, at least half in 100% of redraws of weeks; against wrong days p 0.0005
     VERDICT STANDS
 depth: weight 0.56, 641 whales learned from; published opponent 18.4%, harder opponent 8.9%, 48% of the gain left
     with each stay's own average alone 10.4%; weight of the hour 0.49
@@ -62,10 +62,10 @@ pace: weight 0.46, 1556 whales learned from; published opponent 16.1%, harder op
     by widen.py: +0.172 (+0.094 to +0.267); 60 units, like 13.1 equal ones; widened (+0.067 to +0.301), lower end over five seeds +0.064 to +0.069
     106.7% of the gain left, at least half in 100% of redraws of weeks; against wrong days p 0.0005
     VERDICT STANDS
-course, only whales too far to be the same: weight 0.40, 252 whales learned from; published opponent 11.2%, harder opponent 11.1%, 99% of the gain left
-    with each stay's own average alone 11.2%; weight of the hour -0.35
+course, only whales too far to be the same: weight 0.40, 252 whales learned from; published opponent 11.2%, harder opponent 11.1%, 98% of the gain left
+    with each stay's own average alone 11.2%; weight of the hour -0.44
     as in again.py, weeks drawn: harder opponent 11.1% (5.7% to 14.7%)
-    by widen.py: +0.111 (+0.057 to +0.146); 19 units, like 3.0 equal ones; widened (+0.018 to +0.171), lower end over five seeds +0.013 to +0.020
+    by widen.py: +0.111 (+0.057 to +0.146); 19 units, like 3.0 equal ones; widened (+0.019 to +0.171), lower end over five seeds +0.015 to +0.021
 depth, only whales too far to be the same: weight 0.21, 239 whales learned from; published opponent 8.9%, harder opponent 2.2%, 25% of the gain left
     with each stay's own average alone 3.6%; weight of the hour 0.49
     as in again.py, weeks drawn: harder opponent 2.2% (-2.1% to 9.0%)
