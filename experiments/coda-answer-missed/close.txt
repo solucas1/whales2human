@@ -4,3 +4,4 @@
  1000 to  2000 m:  299 pairs, 113 whales, less than 15 degrees from the caller 12%
  2000 to  3000 m:  217 pairs,  81 whales, less than 15 degrees from the caller 3%
  3000 to 99999 m:  241 pairs,  67 whales, less than 15 degrees from the caller 1%
+under 1000 m: 138 pairs, 58% less than 15 degrees from the caller; 67 of them from two recordings: BLE2018-38420190826T062618Z 37, BLE2018-38420190826T054618Z 30
