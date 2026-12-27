@@ -1,0 +1,13 @@
+silent 10% 0 missed 0 near 200 tries | measured +0.071 | a change 71.5% | no change 10.5% | already under way 2.0% | one encounter 0.5% | cannot tell 15.5%
+silent 10% 0 missed 1.17 near 200 tries | measured +0.085 | a change 85.5% | no change 2.5% | already under way 1.0% | one encounter 0.0% | cannot tell 11.0%
+silent 15% 0 missed 1.17 near 200 tries | measured +0.123 | a change 97.0% | no change 0.0% | already under way 2.5% | one encounter 0.0% | cannot tell 0.5%
+silent 10% 0 missed 1.17 far 200 tries | measured +0.070 | a change 67.5% | no change 12.5% | already under way 0.5% | one encounter 0.5% | cannot tell 19.0%
+silent 15% 0 missed 1.17 far 200 tries | measured +0.101 | a change 94.0% | no change 1.5% | already under way 1.5% | one encounter 0.0% | cannot tell 3.0%
+head 15% 10 missed 1.17 near 200 tries | measured +0.987 | a change 96.0% | no change 0.0% | already under way 2.0% | one encounter 0.0% | cannot tell 2.0%
+head 15% 10 missed 1.17 far 200 tries | measured +0.719 | a change 84.0% | no change 2.5% | already under way 1.0% | one encounter 0.5% | cannot tell 12.0%
+head 15% 10 missed 0 near 200 tries | measured +0.752 | a change 92.0% | no change 2.0% | already under way 2.0% | one encounter 0.5% | cannot tell 3.5%
+silent 15% 0 missed 0 near 200 tries | measured +0.102 | a change 96.0% | no change 1.5% | already under way 0.5% | one encounter 0.0% | cannot tell 2.0%
+silent 20% 0 missed 1.17 near 200 tries | measured +0.159 | a change 99.5% | no change 0.0% | already under way 0.5% | one encounter 0.0% | cannot tell 0.0%
+silent 15% 0 missed 3 near 200 tries | measured +0.149 | a change 99.0% | no change 0.0% | already under way 1.0% | one encounter 0.0% | cannot tell 0.0%
+silent 15% 0 missed 3 far 200 tries | measured +0.096 | a change 87.0% | no change 2.0% | already under way 1.0% | one encounter 0.0% | cannot tell 10.0%
+head 15% 10 missed 3 far 200 tries | measured +0.692 | a change 61.5% | no change 2.0% | already under way 1.0% | one encounter 2.5% | cannot tell 33.0%

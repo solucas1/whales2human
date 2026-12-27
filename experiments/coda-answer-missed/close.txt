@@ -1,0 +1,6 @@
+951 pairs of an asked row and a whale (0 lines without an asked row), 895 with a distance; smallest difference of bearing 6.1
+    0 to   500 m:   18 pairs,   6 whales, less than 15 degrees from the caller 78%
+  500 to  1000 m:  120 pairs,  37 whales, less than 15 degrees from the caller 55%
+ 1000 to  2000 m:  299 pairs, 113 whales, less than 15 degrees from the caller 12%
+ 2000 to  3000 m:  217 pairs,  81 whales, less than 15 degrees from the caller 3%
+ 3000 to 99999 m:  241 pairs,  67 whales, less than 15 degrees from the caller 1%
