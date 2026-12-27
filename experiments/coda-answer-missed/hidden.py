@@ -41,7 +41,7 @@ def main():
     data = A.load(DATA); group = A.encounters(data)
     for r in data: t = np.sort(r.first); LAGS.extend(np.diff(t))
     if KIND not in ("silent", "head"): raise SystemExit("silent or head")
-    with multiprocessing.Pool(4) as pool:
+    with multiprocessing.get_context("fork").Pool(4) as pool:    # the workers need LAGS and the changed planted
         moves = A.draw(data, True); kept = DATA / "usual.pkl"                      # what the moves show without planted answers: the same for every run
         if not kept.exists(): kept.write_bytes(pickle.dumps([pool.map(A.measure, [(r, m, e) for r, m in zip(data, moves)], chunksize=1) for e in (False, True)]))
         got, past = pickle.loads(kept.read_bytes()); sets = None, [np.full(len(r.rows), r.recorder not in A.CLOSED) for r in data]
