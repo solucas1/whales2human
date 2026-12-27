@@ -1,0 +1,7 @@
+445 asked rows, 27 encounters, 895 pairs with a distance
+under 15 degrees, 0 to 1000 m: 80 pairs at 58 rows in 9 encounters, worth 2.7 equal ones; 20190826 44, 20191028 19, 20191003 5, 20180910 4, 20181129 2, 20180710 2
+under 15 degrees, 1000 to 2000 m: 37 pairs at 31 rows in 9 encounters, worth 4.3 equal ones; 20191028 15, 20180910 6, 20200626 5, 20190826 4, 20181006 3, 20181129 1
+under 15 degrees, 2000 to 1000000000 m: 9 pairs at 7 rows in 3 encounters, worth 3.0 equal ones; 20180910 3, 20191028 3, 20200609 3
+15 degrees and more, 0 to 1000 m: 58 pairs at 46 rows in 8 encounters, worth 2.5 equal ones; 20190826 31, 20181129 20, 20181125 2, 20181218 1, 20190703 1, 20181006 1
+15 degrees and more, 1000 to 2000 m: 262 pairs at 155 rows in 15 encounters, worth 6.9 equal ones; 20181129 53, 20180910 48, 20191003 43, 20191028 40, 20181218 27, 20190826 23
+15 degrees and more, 2000 to 1000000000 m: 449 pairs at 178 rows in 12 encounters, worth 5.1 equal ones; 20180910 129, 20181129 122, 20191003 62, 20191028 44, 20190826 30, 20200609 28

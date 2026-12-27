@@ -1,0 +1,10 @@
+1652 pairs of trains
+  0 to   1 degrees along the horizon:   105 pairs, middle share at one delay 0.32, at least 0.6 of the clicks: 25.7%, at least 0.8: 12.4%
+  1 to   3 degrees along the horizon:    91 pairs, middle share at one delay 0.21, at least 0.6 of the clicks: 19.8%, at least 0.8: 13.2%
+  3 to   6 degrees along the horizon:    96 pairs, middle share at one delay 0.19, at least 0.6 of the clicks: 15.6%, at least 0.8: 4.2%
+  6 to   8 degrees along the horizon:    71 pairs, middle share at one delay 0.16, at least 0.6 of the clicks: 7.0%, at least 0.8: 2.8%
+  8 to  10 degrees along the horizon:    61 pairs, middle share at one delay 0.15, at least 0.6 of the clicks: 0.0%, at least 0.8: 0.0%
+ 10 to  15 degrees along the horizon:   152 pairs, middle share at one delay 0.16, at least 0.6 of the clicks: 0.0%, at least 0.8: 0.0%
+ 15 to  30 degrees along the horizon:   342 pairs, middle share at one delay 0.16, at least 0.6 of the clicks: 0.0%, at least 0.8: 0.0%
+ 30 to  60 degrees along the horizon:   281 pairs, middle share at one delay 0.15, at least 0.6 of the clicks: 0.0%, at least 0.8: 0.0%
+ 60 to 181 degrees along the horizon:   385 pairs, middle share at one delay 0.16, at least 0.6 of the clicks: 0.0%, at least 0.8: 0.0%
