@@ -13,10 +13,10 @@ The option `unasked` of hidden.py was not run.
 
 ## Can the whales beside the caller be asked at all?
 
-Added on 27 December 2026, before the score, after the plan of #3198 had taken over the sentence about them. **Not with these recordings, if the answer is to decide something.** Moved moments and planted answers only.
+Added on 27 December 2026, before the score, after the plan of #3198 had taken over the sentence about them. **Not with these recordings, if the answer is to decide something.** Moved moments, planted answers and the mean places of whales over a recording, no listener at a true moment.
 
 - **Echoes** ([copies.txt](copies.txt)): of two steady trains 6 to 8 degrees apart along the horizon 7% repeat each other at one delay (5 of 71 pairs), from 8 to 10 none of 61, from 10 to 15 none of 152.
-- **How the rows were found.** T-1524 wants no other click within 8 degrees of the row for 0.3 s before it and 0.45 s after. With the 3 degrees of a listener that reaches 11 degrees, so silence there can come from the search. Listeners of T-3198, 15 degrees away, are not touched.
+- **How the rows were found.** 48 of the 445 rows come from the rule of T-1524. It wants no other click within 8 degrees of the row for 0.3 s before it and 0.45 s after. With the 3 degrees of a listener that reaches 11 degrees, so silence there could come from the search (not measured). Listeners of T-3198, 15 degrees away, are not touched.
 - **Few encounters** ([beside_places.txt](beside_places.txt)): of the 80 pairs under 1 km that are left out, 63 come from two encounters.
 - **Power** ([beside.txt](beside.txt)), the score of T-3198 with other listeners: from 6 to 15 degrees 64 listeners a move, and 3 in 10 falling silent are read as a change in 72% of 200 tries, 1 in 10 in 9%. From 10 to 15 degrees 29 listeners, and 3 in 10 are read in 30%. "No change" is never said for silence.
 
