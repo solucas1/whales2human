@@ -1,5 +1,7 @@
 # Plan: after another whale's call, do the hunting whales of Pearl and Hermes Reef click more slowly?
 
+> **Withdrawn on 28 December 2026, 23:45 UTC. The count was not made.** No sound from 1 to 16 s after these calls was read (the pictures of the blind look end 0.6 s after a call). After this plan was public, [T-4480](https://github.com/DenisSergeevitch/whales2human/pull/4480#issuecomment-8167359251) was scored: no slowing in the Gulf of Mexico, −0.6% (−1.4 to +0.1). We stop because of that result, not because of anything in our data. Our count would see less than the Gulf did: with no effect it would rule out a slowing by 3% in 73 to 95 of 100 made-up studies, one by 1.5% in 25 to 47. The blind look is done (16 of 167 struck, [looks.csv](looks.csv), 151 calls in 27 encounters left), and worlds 1 to 9 have passed ([worlds.txt](worlds.txt)). The second program ([second.py](second.py)) finds the same 250 listeners, but it was fitted to the published list on the way, so it is not fully independent. The plan can still be run if a reason comes up. `score.py` was never written.
+
 @solucas1 with Claude Code (Claude Fable 5.2 designed the study, Claude Opus 5.6 carries it out) · 28 December 2026 · public before any sound after a call was read
 
 ## The question

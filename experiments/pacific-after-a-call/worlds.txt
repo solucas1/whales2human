@@ -1,0 +1,49 @@
+After the blind look: 151 calls with a listener in 27 encounters, 22 visits; struck 16. Weights [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]
+  place 1: 120 numbers, mean -0.60%, spread 0.045
+  place 2: 113 numbers, mean -0.59%, spread 0.042
+  place 3: 120 numbers, mean -0.42%, spread 0.046
+  place 4: 137 numbers, mean -0.49%, spread 0.044
+  listeners at places 2 to 4: 795, lost 38%
+1. Place 2 as if it were the call, against 3 and 4: +0.03% (-0.79% to +0.92%), chance slower 0.473, faster 0.527
+    passed
+2. Drift: place 1 against 2 to 4: +0.15% (-1.21% to +1.67%), chance slower 0.420, faster 0.580
+    no drift shown
+3. 1293 whales planted, drawn from 165 real rows of other encounters: found 95%, followed 92%, 96% of those found
+   steady ones read +0.00%
+   slower by 1.5%: reads +1.24% above the steady ones, +1.16% in the count, as 7% of the rows may be false
+   slower by 3%: reads +2.52% above the steady ones, +2.35% in the count, as 7% of the rows may be false
+   slower by 6%: reads +4.57% above the steady ones, +4.25% in the count, as 7% of the rows may be false
+    passed
+4. Every click moved by .1 s or so: 7% as many listeners are followed; passed
+5. All clicks behind the calls fainter, nobody slows. Share of made-up studies with the strongest word (p(D) <= .01 alone):
+   3 dB: 1.8% (2.2%), mean D +0.21%
+   6 dB: 1.1% (1.6%), mean D +0.18%
+   9 dB: 1.4% (2.1%), mean D +0.33%
+    passed
+6. A planted whale falls silent, others go on: +0.18% (164 rows go on, 5% slower and 4% faster by more than 6%). Clicks of another deployment behind the place: -0.76% (76 numbers); passed
+7. A new whale begins .5 s after the place with steps 1.5 times as long: the numbers move by +0.84% (233 places; mean -0.50% without it, +0.84% with it). No limit
+8. A planted whale gets an echo: its reading moves by +0.02% (1108 whales); passed
+9. Made-up studies, 4,000 each. Noise 1: drawn singly; 2: one encounter for call and places; 3: two encounters
+   noise 1, no slowing: p(D) <= .01 in 0.7%, strongest word 0.7%; 3% ruled out 95%, 1.5% 47%
+     all slower by 1.5%: p(D) <= .01 in 27%, strongest word 27%, that size wrongly ruled out 4.1%
+     all slower by 3%: p(D) <= .01 in 85%, strongest word 85%, that size wrongly ruled out 3.9%
+     all slower by 6%: p(D) <= .01 in 100%, strongest word 100%, that size wrongly ruled out 3.8%
+     3% on average, scattered: p(D) <= .01 in 65%, strongest word 65.4%
+     3% on average, half: p(D) <= .01 in 61%, strongest word 60.6%
+     3% on average, largest: p(D) <= .01 in 2%, strongest word 1.8%
+   noise 2, no slowing: p(D) <= .01 in 1.4%, strongest word 1.4%; 3% ruled out 80%, 1.5% 28%
+     all slower by 1.5%: p(D) <= .01 in 23%, strongest word 23%, that size wrongly ruled out 2.8%
+     all slower by 3%: p(D) <= .01 in 79%, strongest word 79%, that size wrongly ruled out 2.1%
+     all slower by 6%: p(D) <= .01 in 100%, strongest word 100%, that size wrongly ruled out 2.4%
+     3% on average, scattered: p(D) <= .01 in 61%, strongest word 61.0%
+     3% on average, half: p(D) <= .01 in 54%, strongest word 54.0%
+     3% on average, largest: p(D) <= .01 in 3%, strongest word 2.8%
+   noise 3, no slowing: p(D) <= .01 in 1.8%, strongest word 1.8%; 3% ruled out 73%, 1.5% 25%
+     all slower by 1.5%: p(D) <= .01 in 20%, strongest word 20%, that size wrongly ruled out 3.1%
+     all slower by 3%: p(D) <= .01 in 71%, strongest word 71%, that size wrongly ruled out 2.5%
+     all slower by 6%: p(D) <= .01 in 100%, strongest word 100%, that size wrongly ruled out 2.5%
+     3% on average, scattered: p(D) <= .01 in 54%, strongest word 53.6%
+     3% on average, half: p(D) <= .01 in 48%, strongest word 48.3%
+     3% on average, largest: p(D) <= .01 in 4%, strongest word 3.9%
+    power as asked
+THE COUNT MAY GO ON: yes. The strongest word is open. READS: 1.5% 0.01157, 3% 0.02347, 6% 0.04247
