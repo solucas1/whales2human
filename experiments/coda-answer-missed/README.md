@@ -26,3 +26,17 @@ python3 -I beside_places.py near.csv ANSWER_FOLDER/rows.csv        # beside_plac
 python3 -I beside.py ANSWER_FOLDER DATA                            # beside.txt, LOW 6, about 13 minutes
 python3 -I beside.py ANSWER_FOLDER DATA 200 10 silent 0.3 0        # beside.txt, LOW 10, four minutes
 ```
+
+## After the score
+
+Added on 28 December 2026, after the score of T-3198 was [public](https://github.com/DenisSergeevitch/whales2human/pull/3198#issuecomment-8134098674). Nothing here has a vote, and the looks with one encounter left out were chosen after the score.
+
+- [after_score.txt](after_score.txt): `answer.py score` of `b3a80b1bfc`, run again from the public tables.
+- [after_loo.txt](after_loo.txt): the four answers with each encounter left out, and with other random moves (seed 7).
+- [after_near.txt](after_near.txt): the split at 2 km of [#4260](https://github.com/DenisSergeevitch/whales2human/pull/4260), with the join to near.csv written anew from its plan, each encounter left out, and for the near listeners the looks before the coda.
+
+```sh
+python3 -I after_loo.py ANSWER_FOLDER DATA [7]                     # after_loo.txt, 2.5 minutes each
+python3 -I after_near.py ANSWER_FOLDER DATA NEAR.csv near before   # after_near.txt, five minutes
+python3 -I after_near.py ANSWER_FOLDER DATA NEAR.csv far           # after_near.txt, two minutes
+```
