@@ -1,0 +1,17 @@
+call -0.62% (-1.33 to +0.12), 168 calls, 67 encounters
+none -0.18% (-0.89 to +0.55), 170 calls, 64 encounters
+fewer -0.28% (-0.98 to +0.47), 165 calls, 62 encounters
+lowest without encounter 110 -0.80% (-1.45 to -0.14), 163 calls, 66 encounters
+highest without encounter 109 -0.49% (-1.19 to +0.26), 163 calls, 66 encounters
+highest upper end without encounter 109 -0.49% (-1.19 to +0.26), 163 calls, 66 encounters
+upper end below .009 (1.5%) in 67 of 67 ; below .017 (3%) in 67
+calls with a number at both, call less place -0.31% (-1.68 to +1.06), 141 calls, 58 encounters
+cut 0.03 -0.29% (-0.70 to +0.14), 168 calls, 67 encounters
+cut 0.06 -0.62% (-1.34 to +0.13), 168 calls, 67 encounters
+cut 0.1 -1.12% (-2.19 to -0.06), 168 calls, 67 encounters
+cut 0.3 -1.97% (-3.77 to -0.13), 168 calls, 67 encounters
+a slowing by 1.5% of all planted whales reads 1.07 (rehearse.txt, before false rows are taken off); it stays above the upper end 0.15 until 86% of the rows are false
+a slowing by 3% of all planted whales reads 1.96 (rehearse.txt, before false rows are taken off); it stays above the upper end 0.15 until 93% of the rows are false
+after the calls 84 rows became faster by more than 6% and 59 slower
+without changes beyond 6% +0.12% (-0.52 to +0.74), 96 calls, 50 encounters ; upper end 0.74 against a reading of 1.18 for a slowing of all by 1.5% (silent.txt): until 37% of the rows are false
+the same for 3%, reading 2.19: until 66%
