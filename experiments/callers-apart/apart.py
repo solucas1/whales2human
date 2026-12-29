@@ -1,6 +1,7 @@
 """Do whales that are heard from different sides start codas together (Blake Escarpment)? Rules in plan.md
 
     python3 apart.py find CLICKS ROWS.pkl JOBS          rows of every recording. CLICKS: the tables of ../near-starts/voices.py scan
+    python3 apart.py same CLICKS FRESH                  the same tables, made again from the sound?
     python3 apart.py gate ROWS.pkl                      cases within 10 s and made-up studies on them, no lag is printed
     python3 apart.py single CLICKS JOBS                 listed codas alone: does one coda make a pair of callers apart?
     python3 apart.py plant CLICKS SOUND PLANTS.csv.gz JOBS NUMBER
@@ -71,6 +72,14 @@ def find(clicks, out, jobs):
         got = pool.map(find_one, files, chunksize=8)
     pathlib.Path(out).write_bytes(pickle.dumps(got))
     print(len(got), "recordings,", sum(len(s) for _, s in got), "rows,", sum(r["use"] for _, s in got for r in s), "usable,", sum(r["use"] and r["clean"] for _, s in got for r in s), "of them clean")
+
+
+def same(clicks, fresh):
+    n = bad = 0
+    for path in sorted(pathlib.Path(fresh).glob("*Z.npz")):
+        with np.load(path) as a, np.load(pathlib.Path(clicks) / path.name) as b:
+            n, bad = n + 1, bad + any(not np.array_equal(a[k], b[k]) for k in ("t", "snr", "u", "c"))
+    print(n, "tables made again from the sound,", bad, "of them differ")
 
 
 def days():
@@ -362,5 +371,5 @@ def score(rows, planted, out):
 
 if __name__ == "__main__":
     step, *rest = sys.argv[1:] or [""]
-    steps = {"find": (find, 3), "gate": (gate, 1), "single": (single, 2), "plant": (plant, 5), "read": (read, 1), "score": (score, 3)}
+    steps = {"find": (find, 3), "same": (same, 2), "gate": (gate, 1), "single": (single, 2), "plant": (plant, 5), "read": (read, 1), "score": (score, 3)}
     steps[step][0](*rest) if step in steps and len(rest) == steps[step][1] else sys.exit(__doc__)

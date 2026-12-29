@@ -7,7 +7,7 @@
 At Blake Escarpment, after a coda begins, does a whale **in another direction** start one in the first second more often than in seconds 1 to 3? This asks about starting together, not about answering. It passes no listener check and moves no progress bar.
 
 - **Closest result:** our [near-starts](../near-starts/plan.md), the same recorders and finder, for whales under 4 degrees apart. Undetermined, because it hangs on a correction for pairs the finder misses: 1.33 as counted, 3.19 corrected. It did not count pairs from two sides.
-- Others: T-737 and T-865 (tags off Dominica, 2.54; 3.58 in these bins). T-1437 (Hawaii, by direction, 1.19, 0.63 to 2.25). T-1090 (groups kilometres apart, 1.08).
+- Others: T-737 and T-865 (tags off Dominica, 2.54; 3.58 in these bins). T-1437 (Hawaii, by direction, 1.19, 0.63 to 2.25). #1475 (Hawaii, one day: 1.08; after the fact 1.46, 1.14 to 1.86, for whales 4 degrees or more apart, against 0.67 for nearer ones). That second number is the lead this study tests on new whales.
 - **Shared encounters:** all of them with near-starts, T-3198, T-3213 and T-1524. Independent of Dominica and Hawaii only.
 - **New here:** direction tells the two callers apart even when their codas overlap, so no correction is needed.
 
@@ -22,7 +22,7 @@ The last two rows cannot be told apart here.
 
 ## 2. Data and pairs
 
-BLE2018-384 and BLE2019-705, the 13,075 recordings within three hours of whales, as in near-starts (285 GB from NOAA's open bucket, streamed, no sound kept). Rows of clicks by `voices.rows`, unchanged. Days on which #2069 heard other animals are out.
+BLE2018-384 and BLE2019-705, the 13,075 recordings within three hours of whales, as in near-starts (285 GB from NOAA's open bucket, streamed, no sound kept). The click tables of near-starts are used again; `apart.py same` compares them with fresh ones. Rows of clicks by `voices.rows`, unchanged. Days on which #2069 heard other animals are out.
 
 **A row counts** if it has 5 to 20 clicks and a usual gap of 0.1 s or more (many faster rows are no codas), and does not begin during or within 0.5 s after a row from the same direction (under 4 degrees). The last rule stops the second half of a split coda from being a start of its own.
 
