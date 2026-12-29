@@ -3,6 +3,7 @@
     python3 apart.py find CLICKS ROWS.pkl JOBS          rows of every recording. CLICKS: the tables of ../near-starts/voices.py scan
     python3 apart.py same CLICKS FRESH                  the same tables, made again from the sound?
     python3 apart.py gate ROWS.pkl                      cases within 10 s and made-up studies on them, no lag is printed
+    python3 apart.py partners CLICKS ROWS.pkl           added after the gate: are the callers apart codas at all? No lag is printed
     python3 apart.py single CLICKS JOBS                 listed codas alone: does one coda make a pair of callers apart?
     python3 apart.py plant CLICKS SOUND PLANTS.csv.gz JOBS NUMBER
     python3 apart.py read PLANTS.csv.gz
@@ -36,7 +37,7 @@ def slim(some, up):
         bearing = float(lander.azel(r["way"][None], up)[0][0])
         rest = any(q is not r and q["t"][0] < r["t"][0] < q["t"][-1] + GUARD and q["way"] @ r["way"] > np.cos(np.radians(WAY)) for q in some)
         calm = np.median(np.diff(r["t"])) >= GAP
-        out.append(dict(t=r["t"], way=r["way"], bearing=bearing, clean=r["clean"], spacing=float(r["spacing"]), loud=r["loud"], use=bool(calm and not rest)))
+        out.append(dict(t=r["t"], way=r["way"], bearing=bearing, clean=r["clean"], spacing=float(r["spacing"]), loud=r["loud"], high=float(r["high"]), use=bool(calm and not rest)))
     return out
 
 
@@ -78,7 +79,8 @@ def same(clicks, fresh):
     n = bad = 0
     for path in sorted(pathlib.Path(fresh).glob("*Z.npz")):
         with np.load(path) as a, np.load(pathlib.Path(clicks) / path.name) as b:
-            n, bad = n + 1, bad + any(not np.array_equal(a[k], b[k]) for k in ("t", "snr", "u", "c"))
+            few = max(len(a["t"]), len(b["t"])) < 5  # makes no row. The older tables keep these clicks, voices.py scan writes none
+            n, bad = n + 1, bad + (not few and any(not np.array_equal(a[k], b[k]) for k in ("t", "snr", "u", "c")))
     print(n, "tables made again from the sound,", bad, "of them differ")
 
 
@@ -206,6 +208,31 @@ def gate(rows):
             power[true] = words["found"] / WORLDS
             print(f"  true ratio {true}: found {power[true]:.1%}, weaker than on the tags {words['weaker than on the tags'] / WORLDS:.1%}, undetermined {words['undetermined'] / WORLDS:.1%}, cells in 3 s {np.median(cells):.0f}", flush=True)
         print("GATE A:", "pass" if len(got) >= 12900 and enough and power[1] <= 0.05 and power[2.54] >= 0.6 else "stop")
+
+
+def partners(clicks, rows):
+    """Every clean row and each usable row from another side within 10 s of it: does that other row show pulses as often as known codas do, or as seldom as any row?"""
+    got, known = pickle.loads(pathlib.Path(rows).read_bytes()), collections.defaultdict(list)
+    for c in plants.listed(clicks):
+        known[c["key"]].append(c["t"])
+    hit = lambda key, r: any(np.mean(np.abs(t[:, None] - r["t"][None]).min(1) < 0.004) >= 0.5 for t in known.get(key, []))
+    bad = days()
+    got = [(k, s) for k, s in got if (k[0], k[1][:8]) not in bad]
+    use = [(k, r) for k, s in got for r in s if r["use"]]
+    test = {"clean": lambda r: r["clean"], "peak 3.5 or more": lambda r: r["high"] >= 3.5, "peak 5 or more": lambda r: r["high"] >= 5}
+    coda, rest = [r for k, r in use if hit(k, r)], [r for k, r in use if k not in known]
+    other = {}
+    for k, s in got:
+        for i, j in pairs(s):
+            if s[j]["t"][0] - s[i]["t"][0] < LONGEST:
+                for a, b in ((i, j), (j, i)):
+                    if s[a]["clean"]:
+                        other[k, b] = s[b]
+    print(f"{len(use)} usable rows. Known codas {len(coda)}, rows of recordings without a known coda {len(rest)}, partners of a clean row {len(other)}")
+    share = lambda some, f: np.mean([f(r) for r in some])
+    for name, f in test.items():
+        a, b, c = share(coda, f), share(rest, f), share(other.values(), f)
+        print(f"  {name}: known codas {a:.0%}, other rows {b:.0%}, partners {c:.0%}, so codas among the partners about {max(0, (c - b) / (a - b)):.0%}")
 
 
 def single_one(job):
@@ -371,5 +398,5 @@ def score(rows, planted, out):
 
 if __name__ == "__main__":
     step, *rest = sys.argv[1:] or [""]
-    steps = {"find": (find, 3), "same": (same, 2), "gate": (gate, 1), "single": (single, 2), "plant": (plant, 5), "read": (read, 1), "score": (score, 3)}
+    steps = {"find": (find, 3), "same": (same, 2), "gate": (gate, 1), "partners": (partners, 2), "single": (single, 2), "plant": (plant, 5), "read": (read, 1), "score": (score, 3)}
     steps[step][0](*rest) if step in steps and len(rest) == steps[step][1] else sys.exit(__doc__)

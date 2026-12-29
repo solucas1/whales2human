@@ -71,3 +71,15 @@ Each encounter left out. Over the plants' recovery. Both rows clean. Lags from 0
 In 12 recordings with the most listed codas: 17 later codas with a caller 4 degrees or more apart within 10 s (both clean), 38 (one clean), 71 (any), in 3 recordings. The rules above are stricter. No lag was seen. The finder's thresholds were tuned on this place. The programs were tried on made-up rows only.
 
 After the score: a second program from this text alone and a check by another model, then publication, whatever it says.
+
+## 8. Outcome, 29 December 2026: stopped before the score
+
+No lag was printed and no score made. The question stays **open** at this place.
+
+- Gate A passed as written ([gate.txt](gate.txt)): 211 later codas in 21 encounters. **But the gate counted rows, and most of the callers apart are no codas.** Both rows clean: 10 later codas in 4 encounters, 6 of them in one.
+- How we know ([partners.txt](partners.txt), written after the gate): of the rows from another side near a clean row 7% are clean. Known codas are clean in 68%, any other row of the place in 2%. By three measures of the pulses about 6 to 17% of these partners are codas, so some 14 to 38 of 225.
+- A score would mostly compare codas with pieces of hunting trains, which join nobody. It would read "weaker than on the tags" even if whales join. The power in gate.txt holds only if every row is a coda, so it does not count.
+- Gate C passed ([single.txt](single.txt)): one coda never made a second caller from another side, 0 of 382 found alone and 0 of 1,711 among other clicks. Gate B was not run.
+- The tables of near-starts are right where we made them again: 345 recordings, no difference that can make a row ([same.txt](same.txt)).
+
+**Missing:** recordings with direction in which two whales in clearly different directions exchange codas, 75 or more later codas with both callers shown to be codas, in 10 or more encounters. These two recorders do not have them. So the near-starts lead has no control here.

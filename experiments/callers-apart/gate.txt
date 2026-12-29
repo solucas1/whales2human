@@ -1,0 +1,7 @@
+one row or both clean: 211 later codas with a caller apart in the 10 s before, 21 encounters, [53, 24, 23, 18, 16, 13, 12, 10, 7, 7, 5, 4, 4, 4, 3, 2, 2, 1, 1, 1, 1]
+  true ratio 1: found 2.5%, weaker than on the tags 97.2%, undetermined 0.2%, cells in 3 s 81
+  true ratio 1.6: found 59.5%, weaker than on the tags 39.5%, undetermined 1.0%, cells in 3 s 92
+  true ratio 2.54: found 99.5%, weaker than on the tags 0.5%, undetermined 0.0%, cells in 3 s 107
+  true ratio 3.58: found 100.0%, weaker than on the tags 0.0%, undetermined 0.0%, cells in 3 s 121
+GATE A: pass
+both rows clean: 10 later codas with a caller apart in the 10 s before, 4 encounters, [6, 2, 1, 1]

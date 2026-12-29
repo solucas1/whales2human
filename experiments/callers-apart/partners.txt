@@ -1,0 +1,4 @@
+15131 usable rows. Known codas 292, rows of recordings without a known coda 12451, partners of a clean row 225
+  clean: known codas 68%, other rows 2%, partners 7%, so codas among the partners about 6%
+  peak 3.5 or more: known codas 88%, other rows 8%, partners 22%, so codas among the partners about 17%
+  peak 5 or more: known codas 61%, other rows 1%, partners 6%, so codas among the partners about 7%

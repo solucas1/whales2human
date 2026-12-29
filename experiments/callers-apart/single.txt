@@ -1,0 +1,3 @@
+471 listed codas alone: found 382, usable 324, with a caller apart 0
+put into 2097 stretches without a coda: found 1711, usable 1473, with a caller apart 0
+GATE C: pass
