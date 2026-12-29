@@ -1,5 +1,7 @@
 # T02 | Does a second sonar train improve the next-click forecast?
 
+[Follow-up [#3661](https://github.com/DenisSergeevitch/whales2human/pull/3661) on the same recordings](../../experiments/hawaii-aperture/) recovered no July paths. October's last B interval still won.
+
 **Inconclusive across encounters.** In one Hawaiian encounter, moving
 a forecast toward a second train's pace raised error by 0.902 ms.
 The second encounter gave no eligible paths. This checks timing at a
@@ -76,8 +78,11 @@ Minute sensitivity cannot estimate between-encounter uncertainty.
 
 October gave 3,179 matches on all six channels. Rival peaks removed
 494 and geometry removed 94. Of 2,591 retained arrivals, 88 were near
-file ends, 1,130 lacked B history, two lacked A, three resembled shifted
+file ends, 1,130 lacked B history, 27 lacked A, three resembled shifted
 copies, one return was already underway and 78 had no detected return.
+The original count of two missed 25 searches that stopped at the
+one-second limit before the loop exhaustion counter ran. This
+[correction](../failed/hidden-return.md) leaves 1,264 scored returns.
 In 197 scored cases the next gap exceeded 1.5 times B's mean. Missed
 clicks could inflate these errors. No inference of silence is possible.
 

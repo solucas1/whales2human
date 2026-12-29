@@ -1,6 +1,10 @@
 # T01 · Does the other tagged whale's call start the listener swimming?
 
+> **Update.** A [matched-rate design](../failed/partner-strokes.md), checked first on a documented response, scored 32 of these calls and found no excess stroking (p = 0.70). This question is retired for these tags.
+
 **Short answer: inconclusive.** We could test only **5** calls whose pulse interval was consistent with the partner's while the listener rested near the surface. The plan required 15, and all three threshold crossings came from one listener on one day. In all 5, the caller was already swimming. The test cannot separate a cue from a departure both whales had already begun.
+
+**[Return to cycling audit](../failed/glide-return.md).** The three crossings reproduce. All five windows had repeated motion on two sensors before the first click. At any depth only one low-motion episode had an earlier comparison, with a repeat in both windows.
 
 ## Why this test
 
@@ -44,6 +48,14 @@ Three of the 5 eligible partner calls were followed by strokes, 9 to 14 s later.
 **Most exchanges consistent with the partner's pulse interval between two tagged whales happened at depth.** On 1 April 2015, every partner call reached a listener at 45 m or deeper. On 31 March, all 14 calls heard by PINCHY arrived at 48 m or deeper. A "resting listener near the surface" is rarely present when the other tagged whale calls. This limits any surface-departure test of T01 on these tags, not just ours.
 
 **The available examples point the wrong way for a clean test.** Every eligible partner call came from a caller already swimming. If the listener then started too, a shared departure explains the event as well as a cue does.
+
+## Were there repeated movements?
+
+A [recount on 31 March](../failed/fork-onsets.md) reproduced the three
+crossings. All three led into two alternating peaks and only one
+into three at the original height threshold. Matching the other tag's
+activity left fewer than ten controls for two of four windows.
+The original verdict stands. @TeaOwl · [#3406](https://github.com/DenisSergeevitch/whales2human/pull/3406)
 
 ## Next test
 

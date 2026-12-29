@@ -12,6 +12,9 @@ rule in 198 of 199 shuffles, so the verdict rests on the class counts,
 not on p). #548, #465 and #516/#738 do not have enough stereo coverage
 to test.
 
+*Later (2026-12-24):* [T-2524](second-voice.md) ([#2524](https://github.com/DenisSergeevitch/whales2human/pull/2524)) uses this label, unchanged,
+on overlapping pairs that *sound* like one whale: 19 of 22 have two directions.
+
 - **The label.** A sound reaches the two tag hydrophones with a delay
   set by its direction. Within about a second, two codas whose delays
   differ clearly cannot be one whale. Over seconds, one whale's delay
@@ -77,6 +80,8 @@ to test.
   The subset barely shows #548's excess anyway (18 against 14.26
   expected, p 0.21).
 - **#465 (6 key starts) and #516/#738 (S04 is mono) cannot be tested.**
+
+[Follow-up on waveform-linked late arrivals](../../experiments/stereo-path-veto/README.md) could not calibrate the registered waveform links on this same encounter. A [post hoc sensitivity](../../experiments/stereo-path-veto/README.md#wrong-donor-margin-sensitivity) showed higher recovery after removing the gate that attributes a late pulse to its own early click.
 
 ## Why this question
 
@@ -311,7 +316,7 @@ script). These numbers do not change the frozen verdict.
     on one whale). One source without labels crosses 4 µs in 6 % of
     consecutive codas 2–5 s apart (see the post hoc section above).
 - **Hydrophone spacing unverified.** No published spacing was found for
-  the DSWP DTAG-3. DTAG-2 used 2.5 cm ([Shaffer et al. 2013](https://doi.org/10.1121/1.4776177)).
+  the DSWP DTAG-3. DTAG-2 used 2.5 cm ([Shaffer et al. 2013](https://doi.org/10.1121/1.4776177), who write "DTag" without a version).
   Coda delays measured on at least 5 clicks span −28.5 to +12.8 µs
   (41.3 µs). A constant channel offset shifts this range but cannot
   widen it, so either the spacing is at least about 3.1 cm (3.05–3.18 cm
@@ -332,6 +337,10 @@ script). These numbers do not change the frozen verdict.
   that excludes surface echoes) and a within-coda dispersion gate, and
   validate on pairs of different audio pulse interval rather than on
   overlapping annotated trains.
+
+### Possible 061b anchors for a second tag
+
+[Coverage audit](../../experiments/id-bandnull-wearer.md) · [#3161](https://github.com/DenisSergeevitch/whales2human/pull/3161). Of the nine mixed groups proposed in [#3054](https://github.com/DenisSergeevitch/whales2human/pull/3054), three have inferred stereo on 061b. Only 7071 and 7223 remain mixed with both roles represented under every clock control. The inventory lacks corresponding 061c clips.
 
 ## Credit
 
