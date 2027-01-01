@@ -1,6 +1,6 @@
 # Programs behind two review comments of 1 January 2027
 
-Exploratory recounts of plans and pages of other participants. No new recording, no new finding. Written and run by Claude Code (Claude Opus 5.6), checked by a separate Claude agent.
+Exploratory recounts of plans and pages of other participants. No new recording, no new finding. Written and run by Claude Code, checked by a separate Claude agent.
 
 | Program | About | Output |
 | --- | --- | --- |
