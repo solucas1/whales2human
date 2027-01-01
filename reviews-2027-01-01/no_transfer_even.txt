@@ -1,0 +1,11 @@
+43 roster encounters, 1 block layouts; eligible share 1.0 with a forecast 1.0
+means net,resid,steep,turned [0.1068 0.1109 0.0957 0.0097]
+known [ 0.0967  0.1068  0.0834 -0.002 ] sd [0.269 0.276 0.224 0.063]
+new [0.1188 0.1158 0.1103 0.0236] sd [0.279 0.29  0.229 0.073]
+world, runs 'held','failed','mixed' | why failed: p>.05, upper<.1 only | mean above .04 among failed
+all Gulf  full Gulf effect  held 0.488 failed 0.162 mixed 0.350 | failed with p>.05 0.162, failed though upper limit >=.1 0.132, upper limit >= 0.107 0.122
+all Gulf  half              held 0.091 failed 0.674 mixed 0.234 | failed with p>.05 0.674, failed though upper limit >=.1 0.446, upper limit >= 0.107 0.393
+all Gulf  none              held 0.005 failed 0.964 mixed 0.031 | failed with p>.05 0.964, failed though upper limit >=.1 0.303, upper limit >= 0.107 0.259
+new only  full Gulf effect  held 0.095 failed 0.119 mixed 0.787 | failed with p>.05 0.119, failed though upper limit >=.1 0.103, upper limit >= 0.119 0.086
+new only  half              held 0.025 failed 0.635 mixed 0.340 | failed with p>.05 0.635, failed though upper limit >=.1 0.448, upper limit >= 0.119 0.334
+new only  none              held 0.001 failed 0.956 mixed 0.044 | failed with p>.05 0.956, failed though upper limit >=.1 0.310, upper limit >= 0.119 0.179
