@@ -17,3 +17,7 @@
 real	1m35.843s
 user	1m35.674s
 sys	0m0.104s
+   caller half, companions as alike as gate 1 found: the verdict falls in 30.9%
+   the same, a third of the call voices false: the verdict falls in 18.1%
+   caller .7, companions as alike as gate 1 found: the verdict falls in 56.6%
+   another whale, companions as alike as gate 1 found: the verdict falls in 3.2%

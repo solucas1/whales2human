@@ -79,3 +79,7 @@ All 252 encounters were read. No voice of a call was compared with a line of its
 - Gate S: .32 of the voices of calls lie outside the lines of their recorder, .27 of the deep callers' outside all lines. Rule 13: no readable line rises to 40 ms or less in the ten blocks, so it cannot be counted.
 
 By the plan either failure stops it. The count is not run and the rules are not changed a second time.
+
+**Independent check before reporting (separate agent).** It recounted both numbers of gate 1 with its own pairing and agrees with the stop. At most about 5 of the 26 companion matches look like one train split in two; without them .36. Blocks drawn again: .29 to .585. `count.py` held the chance match of another whale at .15, not at the value of gate 1 as this plan asked, which flatters gate 3. With .41 (last four lines of `gate-power.txt`): caller half 30.9%, with a third of the call voices false 18.1%, caller .7 56.6%, another whale 3.2%.
+
+What this shows: two whales of one group are too alike in this measure to tell a caller from a companion. It says nothing on whether the caller dives. It would take a measure that separates companions (under .15 on new blocks), or tags or positions that name the caller, and a new plan.

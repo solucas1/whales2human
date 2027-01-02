@@ -69,6 +69,7 @@ def yields(T, total):
 WORLDS = (                                                       # name, share of the caller among after-call lines, its share among control lines, chance that another whale matches, how uneven that is between encounters, share of encounters whose call voice is false
     ("caller half", .5, .1, .15, 4., 0.), ("caller .3", .3, .1, .15, 4., 0.), ("caller .7", .7, .1, .15, 4., 0.), ("caller half, a third of the call voices false", .5, .1, .15, 4., .33), ("caller half, companions more alike", .5, .1, .27, 2., 0.), ("caller half, and a fifth of the other lines", .5, .2, .15, 4., 0.),
     ("caller half, one recorder has a third of the cases", .5, .1, "one", 4., 0.), ("caller half, only loud whales read: every second call and line lost", .5, .1, "loud", 4., 0.),
+    ("caller half, companions as alike as gate 1 found", .5, .1, .41, 4., 0.), ("the same, a third of the call voices false", .5, .1, .41, 4., .33), ("caller .7, companions as alike as gate 1 found", .7, .1, .41, 4., 0.), ("another whale, companions as alike as gate 1 found", 0., 0., .41, 4., 0.),
     ("another whale, one recorder has a third of the cases", 0., 0., "one", 4., 0.), ("another whale", 0., 0., .15, 4., 0.), ("another whale, companions more alike", 0., 0., .27, 2., 0.), ("another whale, caller at other times too", .1, .1, .15, 4., 0.), ("another whale, a third of the groups of one size", 0., 0., None, None, 0.), ("whole group of 4, the caller no more than the others", .25, .25, .15, 4., 0.))
 
 
