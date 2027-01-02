@@ -1,0 +1,10 @@
+new files 1000 hours 625.0 lost s 0.0 marks 4 files with marks 2 isolated 0
+starts 0 of 1100 N 0 95% upper bound 106 99% 163 chance of 0 or fewer at N 150, 100: 0.014 0.059
+starts 2 of 1100 N 71 95% upper bound 223 99% 297 chance of 2 or fewer at N 150, 100: 0.205 0.463
+files with an isolated mark 0 verdict (stage 1): NOT WORTH IT
+files without a click of 21 dB 0.68
+{('phr_b_13', False): 227, ('phr_b_13', True): 122, ('phr_b_15', False): 172, ('phr_b_15', True): 126, ('phr_b_16', False): 233, ('phr_b_16', True): 120}
+known with 1 or 2 calls 9 with an isolated one 4
+A+B+C1 now: best 100 5, 50, 95% [ 57. 134. 298.] share over 300 0.048
+plants {-3.0: {'sum': 72, 'size': 126}, 0.0: {'sum': 107, 'size': 126}} own level by recorder {'phr_b_13': {'sum': 32, 'size': 42}, 'phr_b_15': {'sum': 37, 'size': 42}, 'phr_b_16': {'sum': 38, 'size': 42}}
+known encounters 32 with an isolated call 24 calls 287 isolated 105
