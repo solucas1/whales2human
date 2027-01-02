@@ -1,0 +1,19 @@
+40 encounters with a sinking line, 142 control lines; a caller matches its own line in 0.72
+   caller half: the verdict falls in 80.7%
+   caller .3: the verdict falls in 30.4%
+   caller .7: the verdict falls in 98.0%
+   caller half, a third of the call voices false: the verdict falls in 50.5%
+   caller half, companions more alike: the verdict falls in 53.7%
+   caller half, and a fifth of the other lines: the verdict falls in 53.5%
+   caller half, one recorder has a third of the cases: the verdict falls in 78.5%
+   caller half, only loud whales read: every second call and line lost: the verdict falls in 46.0%
+   another whale, one recorder has a third of the cases: the verdict falls in 2.4%
+   another whale: the verdict falls in 1.8%
+   another whale, companions more alike: the verdict falls in 1.9%
+   another whale, caller at other times too: the verdict falls in 1.4%
+   another whale, a third of the groups of one size: the verdict falls in 2.4%
+   whole group of 4, the caller no more than the others: the verdict falls in 1.8%
+
+real	1m35.843s
+user	1m35.674s
+sys	0m0.104s

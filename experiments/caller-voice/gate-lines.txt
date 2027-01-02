@@ -1,0 +1,14 @@
+half lines 390, read 0.51, at random times 0.008
+same line 68 pairs, within .10 ms 0.794; that moved 30 ms or more 16, 0.750; Spearman of difference and way +0.10
+two lines at once 64 pairs, 0.406
+   pool_472 4 0.75 0 nan
+   pool_481 13 0.69 9 0.44
+   pool_522 7 0.86 7 0.71
+   pool_523 6 0.67 5 0.60
+   pool_544 2 1.00 6 0.33
+   pool_592 2 0.50 1 0.00
+   pool_647 7 0.71 5 0.60
+   pool_665 11 0.91 21 0.24
+   pool_681 10 0.80 6 0.17
+   pool_71 6 1.00 4 0.75
+rule 13: 0 readable lines that rise to 40 ms or less; lines that sink 6 to 18 min later match 0 of 0, 26 to 46 min later 0 of 0
