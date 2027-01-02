@@ -1,0 +1,36 @@
+1 caller and recording only, as in power.py: 2000 studies, AUC as printed 0.608
+   trained as planned: inside 0.501 · more 88 · enough 1813 · undecided 99
+   trained centred:    inside 0.500 · more 115 · enough 1796 · undecided 89
+   either line says more 181 · both say enough 1667
+2 form, the printed edge, as in power.py: 2000 studies, AUC as printed 0.603
+   trained as planned: inside 0.556 · more 1473 · enough 102 · undecided 425
+   trained centred:    inside 0.554 · more 1446 · enough 134 · undecided 420
+   either line says more 1598 · both say enough 69
+3 nothing inside, a second direction between callers: 2000 studies, AUC as printed 0.607
+   trained as planned: inside 0.500 · more 72 · enough 1841 · undecided 87
+   trained centred:    inside 0.500 · more 106 · enough 1776 · undecided 118
+   either line says more 161 · both say enough 1658
+4 form as in 2, callers also differ along another direction: 2000 studies, AUC as printed 0.633
+   trained as planned: inside 0.540 · more 1084 · enough 479 · undecided 437
+   trained centred:    inside 0.553 · more 1396 · enough 150 · undecided 454
+   either line says more 1538 · both say enough 95
+5 inside a caller as strong as in 2, between callers only the other direction: 2000 studies, AUC as printed 0.615
+   trained as planned: inside 0.522 · more 742 · enough 878 · undecided 380
+   trained centred:    inside 0.555 · more 1477 · enough 126 · undecided 397
+   either line says more 1549 · both say enough 91
+6 nothing inside, longer and stronger mood: 2000 studies, AUC as printed 0.593
+   trained as planned: inside 0.500 · more 67 · enough 1786 · undecided 147
+   trained centred:    inside 0.499 · more 106 · enough 1741 · undecided 153
+   either line says more 156 · both say enough 1606
+7 form as in 2, longer and stronger mood: 2000 studies, AUC as printed 0.588
+   trained as planned: inside 0.552 · more 1328 · enough 174 · undecided 498
+   trained centred:    inside 0.552 · more 1339 · enough 172 · undecided 489
+   either line says more 1503 · both say enough 103
+8 inside a caller as strong as in 2, but along another direction for every caller: 2000 studies, AUC as printed 0.605
+   trained as planned: inside 0.500 · more 69 · enough 1822 · undecided 109
+   trained centred:    inside 0.500 · more 101 · enough 1781 · undecided 118
+   either line says more 154 · both say enough 1655
+9 inside a caller as strong as in 2, between callers the opposite way: 2000 studies, AUC as printed 0.577
+   trained as planned: inside 0.470 · more 5 · enough 1979 · undecided 16
+   trained centred:    inside 0.554 · more 1461 · enough 115 · undecided 424
+   either line says more 1461 · both say enough 115
