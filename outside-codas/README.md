@@ -1,0 +1,3 @@
+# A blind count of sperm whale codas in NOAA's Pacific recordings
+
+By @solucas1 with Claude Code, 2 January 2027. 400 files of PIPAN 200 kHz drawn by lot, read whole with the finder of T-2994 (sum mended), each mark judged on pictures by two blind readers. Plan, notes, result and corrections: [plan.md](plan.md). Marks that both readers took: [marks-taken.csv](marks-taken.csv) (clock from the `harp` block). All marks: marks.tgz. Programs need `whale.py`, `rests.py` and `mended.py` of `experiments/deep-callers` beside them, and have the paths of our machine in them. Nothing later than 2.5 s after a mark was drawn or counted. No audio is included.
