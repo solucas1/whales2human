@@ -11,7 +11,7 @@ import multiprocessing as mp
 import numpy as np, soundfile as sf
 from scipy.signal import sosfiltfilt
 from scipy.ndimage import uniform_filter1d
-import fetch as F, voice as V, chains as C
+import fetch as F, voice as V, chains as C, match
 w = F.w; FS = F.FS
 BEFORE, AFTER, NEARBY, LEAST = -34 * 60., 51 * 60., 180., 15
 
@@ -30,7 +30,7 @@ def rows(x, t0):
 
 
 def one(job):
-    unit, at, files, out, R, zero = job; f = out / f"{unit}.npz"
+    unit, at, files, out, R, zero, every = job; f = out / f"{unit}.npz"
     if f.exists(): return
     tmp = out / "tmp"; tmp.mkdir(exist_ok=True); S = V.Sound.__new__(V.Sound); S.p = []; G = []; gone = []
     try:
@@ -53,11 +53,14 @@ def one(job):
         Q = [x for x in C.chains(R) if x[-1, 0] - x[0, 0] >= 105] if len(R) else []; M, P, Z = [], [], []
         for i, x in enumerate(Q):
             if x[-1, 0] < at + BEFORE or x[0, 0] > at + AFTER: continue
-            lo, hi = max(at + BEFORE, x[0, 0] - 30), min(at + AFTER, x[-1, 0] + 30); o = V.clicks_of(x, [y for j, y in enumerate(Q) if j != i], S, lo, hi); M.append((i, x[0, 0] - at, x[-1, 0] - at, x[0, 1], x[-1, 1], np.median(x[:, 2]), len(o)))
+            head = (i, x[0, 0] - at, x[-1, 0] - at, x[0, 1], x[-1, 1], np.median(x[:, 2]))
+            if not every and not match.kind(head): M.append((*head, -1)); continue   # no part of the count
+            lo, hi = max(at + BEFORE, x[0, 0] - 30), min(at + AFTER, x[-1, 0] + 30); o = V.clicks_of(x, [y for j, y in enumerate(Q) if j != i], S, lo, hi); M.append((*head, len(o)))
             if len(o) < LEAST: continue
             g = np.random.default_rng(i); z = g.uniform(lo, hi, len(o)); e = o[:, 1] / 1e3
             for t, d, r in zip(o[:, 0], e, z):
-                q = [V.spectra(S, [v])[:, V.BAND] for v in (t, t + d, r, r + d)]
+                q = [V.spectra(S, [v])[:, V.BAND] for v in ((t, t + d, r, r + d) if every else (t, t + d))]
+                if not every: q += [np.zeros_like(q[0])] * 2 if len(q[0]) else []
                 if all(len(v) for v in q): P.append((i, t - at, d * 1e3)); Z.append(np.concatenate(q))
         h = f.with_name("half_" + f.name); np.savez_compressed(h, rows=np.array(I).reshape(-1, 7), cuts=np.array(W, "f4").reshape(-1, V.A + V.B), M=np.array(M).reshape(-1, 7), P=np.array(P).reshape(-1, 3), Z=np.array(Z, "f2").reshape(-1, 4, V.BAND.sum())); h.replace(f)
     finally:
@@ -66,7 +69,7 @@ def one(job):
 
 
 if __name__ == "__main__":
-    out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True); R = C.ridges(); U = C.units(); J = [(r["unit"], float(r["at"]), r["file"].split(), out, R.get(r["unit"], np.zeros((0, 4))), U[r["unit"]]["zero"]) for r in csv.DictReader(open(sys.argv[1]))]; t = time.time(); bad = 0
+    out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True); R = C.ridges(); U = C.units(); J = [(r["unit"], float(r["at"]), r["file"].split(), out, R.get(r["unit"], np.zeros((0, 4))), U[r["unit"]]["zero"], r["what"] == "gate1") for r in csv.DictReader(open(sys.argv[1]))]; t = time.time(); bad = 0
     with ProcessPoolExecutor(int(sys.argv[3]) if len(sys.argv) > 3 else 4, mp_context=mp.get_context("fork")) as p:
         X = {p.submit(one, j): j[0] for j in J}
         for i, f in enumerate(as_completed(X)):

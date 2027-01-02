@@ -3,6 +3,8 @@
 
     python3 gates.py lines FOLDER     gate 1: pool blocks without marks
     python3 gates.py deep FOLDER      gates P and 1b: callers deep down with an echo of their own
+    python3 gates.py rise FOLDER      rule 13 on the same pool blocks: a rising line stands for a whale that came up
+    python3 gates.py spread FOLDER    gate S: voices of calls that no line of their recorder has; needs table.pkl of count.py. Whole lists only, no call meets its own encounter
 """
 import glob, itertools, pathlib, sys
 import numpy as np
@@ -72,4 +74,29 @@ def deep(folder):
     with open(pathlib.Path(__file__).parent / "deep-read.csv", "w") as f: f.write("encounter,call_voice,call_uniq,sign,line_voice,line_uniq,delay\n" + "".join(",".join(f"{v:.3f}" for v in o) + "\n" for o in O))
 
 
-if __name__ == "__main__": dict(lines=lines, deep=deep)[sys.argv[1]](sys.argv[2])
+def rise(folder):
+    o = [[], []]; n = 0
+    for f in sorted(glob.glob(folder + "/*.npz")):
+        _, _, T, P, Z = M.unit(f); L = []
+        for m in T:
+            k = P[:, 0] == m[0]; x = M.chain(P[k][:, 1:], Z[k], M.UNIQ, 0.)[0] if k.any() else None
+            if x is not None and abs(m[4] - m[3]) >= M.MOVE: L.append((m[1], m[2], m[3], m[4], x))
+        for r in L:                                              # every readable line that rises and ends at 40 ms or less
+            if r[3] > r[2] or r[3] > 40: continue
+            n += 1
+            for s in L:
+                w = s[0] - r[1]
+                if s[3] > s[2]: [o[i].append(abs(s[4] - r[4]) <= M.LIKE) for i, (a, b) in enumerate((M.AFTER, M.CONTROL[1])) if a <= w <= b]
+    print(f"rule 13: {n} readable lines that rise to 40 ms or less; lines that sink 6 to 18 min later match {sum(o[0])} of {len(o[0])}, 26 to 46 min later {sum(o[1])} of {len(o[1])}")
+
+
+def spread(folder):
+    import pickle
+    T = pickle.load(open(folder + "/table.pkl", "rb")); D = np.genfromtxt(pathlib.Path(__file__).parent / "deep-read.csv", delimiter=",", skip_header=1); out = []; al = []
+    for d in sorted({e["rec"] for e in T}):
+        x = [l["voice"][1.5, False] for e in T if e["rec"] == d for l in e["lines"] if l["voice"][1.5, False] is not None]; v = [a for e in T if e["rec"] == d and e["what"] != "struck" for a in e["voices"][1.5, "none"]]; al += x
+        if len(x) >= 20: a, b = np.percentile(x, [2.5, 97.5]); out += [not a <= q <= b for q in v]; print(f"   {d}: lines {len(x)}, middle 95% {a:.2f} to {b:.2f} ms; voices of calls {len(v)}, outside {sum(not a <= q <= b for q in v)}")
+    a, b = np.percentile(al, [2.5, 97.5]); q = D[D[:, 2] >= M.UNIQ, 1]; z = np.mean((q < a) | (q > b)); print(f"gate S: voices of calls outside the lines of their recorder {np.mean(out):.2f} of {len(out)}, deep callers outside all lines {z:.2f} of {len(q)}")
+
+
+if __name__ == "__main__": dict(lines=lines, deep=deep, rise=rise, spread=spread)[sys.argv[1]](sys.argv[2])
