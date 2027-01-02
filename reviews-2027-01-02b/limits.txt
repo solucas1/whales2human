@@ -1,0 +1,100 @@
+#5717  4061 cases, 62 days, planted in the program: -64.47 per unit of A (-0.10 of the spreads; spread of A 0.1504, of B 96.95)
+   as published: gain -0.0530% p 0.1787, net -0.1532% p 0.1388
+   its power check: gain +0.7777% p 0.0169, net +0.6814% p 0.0379; rule for P1 NOT met, G1 to G4 NOT met
+   slope +5.565 (-15.07 to +26.77), in units of its plant -0.09 (-0.42 to +0.23)
+   largest day BLE2018-508|20180910: 593 cases (15%), slope without it in units of the plant -0.04
+     0 x its plant:  drawn: P1   0.0%, whole rule   0.0%  signs: P1   0.0%, whole rule   0.0%
+     1 x its plant:  drawn: P1  32.4%, whole rule  11.3%  signs: P1  46.6%, whole rule  34.7%
+   1.5 x its plant:  drawn: P1  91.8%, whole rule  58.6%  signs: P1  99.8%, whole rule  96.5%
+     2 x its plant:  drawn: P1  99.8%, whole rule  85.4%  signs: P1 100.0%, whole rule 100.0%
+     3 x its plant:  drawn: P1 100.0%, whole rule  98.0%  signs: P1 100.0%, whole rule 100.0%
+#5719  2192 cases, 54 days, planted in the program: +0.1 per unit of A (spread of A 42.85, of B 43.06; +0.100 of the spreads)
+   as published: gain -0.2743% p 0.5823, net -0.0372% p 0.9743
+   its power check: gain +1.0321% p 0.3097, net +1.1558% p 0.1300; rule for P1 NOT met, G1 to G4 met
+   slope +0.01856 (-0.04639 to +0.08567), in units of its plant +0.19 (-0.46 to +0.86)
+   largest day BLE2018-508|20180910: 313 cases (14%), slope without it in units of the plant +0.12
+     0 x its plant:  drawn: P1   0.0%, whole rule   0.0%  signs: P1   0.0%, whole rule   0.0%
+     1 x its plant:  drawn: P1   9.0%, whole rule   3.2%  signs: P1   1.6%, whole rule   0.4%
+   1.5 x its plant:  drawn: P1  27.1%, whole rule  17.4%  signs: P1  13.6%, whole rule   6.0%
+     2 x its plant:  drawn: P1  46.9%, whole rule  42.0%  signs: P1  39.9%, whole rule  21.6%
+     3 x its plant:  drawn: P1  96.8%, whole rule  95.0%  signs: P1  99.8%, whole rule  74.3%
+#5720  3254 cases, 61 days, planted in the program: +0.1 per unit of A (spread of A 0.1489, of B 0.1465; +0.102 of the spreads)
+   as published: gain -0.0854% p 0.0313, net +0.1235% p 0.2759
+   its power check: gain +1.2000% p 0.0135, net +1.3963% p 0.0062; rule for P1 NOT met, G1 to G4 NOT met
+   slope +0.006743 (-0.02876 to +0.0464), in units of its plant +0.07 (-0.29 to +0.46)
+   largest day BLE2018-508|20180910: 477 cases (15%), slope without it in units of the plant +0.06
+     0 x its plant:  drawn: P1   0.0%, whole rule   0.0%  signs: P1   0.0%, whole rule   0.0%
+     1 x its plant:  drawn: P1  33.5%, whole rule   4.5%  signs: P1  19.2%, whole rule   7.5%
+   1.5 x its plant:  drawn: P1  79.7%, whole rule  13.0%  signs: P1  81.8%, whole rule  45.9%
+     2 x its plant:  drawn: P1  94.0%, whole rule  26.5%  signs: P1  98.7%, whole rule  75.3%
+     3 x its plant:  drawn: P1  99.5%, whole rule  73.5%  signs: P1 100.0%, whole rule  98.5%
+#5698  17435 cases, 325 days, planted in the program: -0.81 per unit of A (-0.10 of the spreads; spread of A 0.1649, of B 1.336)
+   as published: gain -0.0001% p 0.9980, net +0.0071% p 0.7859
+   its power check: gain +1.5175% p 0.0001, net +1.5255% p 0.0001; rule for P1 met, G1 to G4 met
+   slope -0.09829 (-0.248 to +0.02913), in units of its plant +0.12 (-0.04 to +0.31)
+   largest day BLE2018-508|20180910: 2753 cases (16%), slope without it in units of the plant +0.13
+     0 x its plant:  drawn: P1   0.0%, whole rule   0.0%  signs: P1   0.0%, whole rule   0.0%
+     1 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+   1.5 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+     2 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+     3 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+#5704  19108 cases, 340 days, planted in the program: +0.1841 per unit of A (+0.10 of the spreads; spread of A 0.7218, of B 1.329)
+   as published: gain -0.0033% p 0.7124, net +0.0110% p 0.2558
+   its power check: gain +1.0466% p 0.0001, net +1.0632% p 0.0001; rule for P1 met, G1 to G4 met
+   slope -0.0121 (-0.03198 to +0.01038), in units of its plant -0.07 (-0.17 to +0.06)
+   largest day BLE2018-508|20180910: 2919 cases (15%), slope without it in units of the plant -0.03
+     0 x its plant:  drawn: P1   0.0%, whole rule   0.0%  signs: P1   0.0%, whole rule   0.0%
+     1 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+   1.5 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+     2 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+     3 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+#5712  12464 cases, 279 days, planted in the program: -0.7169 per unit of A (-0.10 of the spreads; spread of A 0.1641, of B 1.176)
+   as published: gain -0.0204% p 0.1181, net -0.0017% p 0.9404
+   its power check: gain +0.8747% p 0.0002, net +0.8874% p 0.0001; rule for P1 met, G1 to G4 met
+   slope +0.03653 (-0.1022 to +0.1872), in units of its plant -0.05 (-0.26 to +0.14)
+   largest day BLE2018-508|20180910: 1928 cases (15%), slope without it in units of the plant -0.10
+     0 x its plant:  drawn: P1   0.0%, whole rule   0.0%  signs: P1   0.0%, whole rule   0.0%
+     1 x its plant:  drawn: P1  99.5%, whole rule  99.5%  signs: P1  99.7%, whole rule  99.7%
+   1.5 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+     2 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+     3 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+#5714  17435 cases, 325 days, planted in the program: +0.5 per unit of A (spread of A 0.3571, of B 1.336; +0.134 of the spreads)
+   as published: gain -0.0148% p 0.0903, net -0.0037% p 0.6332
+   its power check: gain +2.2703% p 0.0001, net +2.2768% p 0.0001; rule for P1 met, G1 to G4 met
+   slope +0.01454 (-0.04641 to +0.07879), in units of its plant +0.03 (-0.09 to +0.16)
+   largest day BLE2018-508|20180910: 2753 cases (16%), slope without it in units of the plant +0.03
+     0 x its plant:  drawn: P1   0.0%, whole rule   0.0%  signs: P1   0.0%, whole rule   0.0%
+     1 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+   1.5 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+     2 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+     3 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+#5715  19569 cases, 345 days, planted in the program: +0.1 per unit of A (spread of A 1.218, of B 0.9504; +0.128 of the spreads)
+   as published: gain +0.2624% p 0.3613, net -0.4246% p 0.0120
+   its power check: gain +4.1451% p 0.0001, net +2.1511% p 0.0001; rule for P1 met, G1 to G4 met
+   slope +0.04217 (+0.02305 to +0.08519), in units of its plant +0.42 (+0.23 to +0.85)
+   largest day BLE2018-508|20180910: 2982 cases (15%), slope without it in units of the plant +0.40
+     0 x its plant:  drawn: P1   0.0%, whole rule   0.0%  signs: P1   0.0%, whole rule   0.0%
+     1 x its plant:  drawn: P1  65.7%, whole rule  39.7%  signs: P1  99.9%, whole rule  99.8%
+   1.5 x its plant:  drawn: P1 100.0%, whole rule  97.0%  signs: P1 100.0%, whole rule 100.0%
+     2 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+     3 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+#5727  20112 cases, 347 days, planted in the program: +0.05 per unit of A (spread of A 0.3069, of B 0.1636; +0.094 of the spreads)
+   as published: gain +0.0222% p 0.4514, net +0.0324% p 0.2480
+   its power check: gain +0.6502% p 0.0001, net +0.6555% p 0.0001; rule for P1 met, G1 to G4 met
+   slope -0.009203 (-0.01645 to -0.001257), in units of its plant -0.18 (-0.33 to -0.03)
+   largest day BLE2018-508|20180910: 3193 cases (16%), slope without it in units of the plant -0.15
+     0 x its plant:  drawn: P1   0.0%, whole rule   0.0%  signs: P1   0.0%, whole rule   0.0%
+     1 x its plant:  drawn: P1  99.9%, whole rule  87.8%  signs: P1 100.0%, whole rule  97.5%
+   1.5 x its plant:  drawn: P1 100.0%, whole rule  99.0%  signs: P1 100.0%, whole rule 100.0%
+     2 x its plant:  drawn: P1 100.0%, whole rule  99.9%  signs: P1 100.0%, whole rule 100.0%
+     3 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%
+#5728  17869 cases, 332 days, planted in the program: +0.01424 per unit of A (+0.10 of the spreads; spread of A 1.15, of B 0.1637)
+   as published: gain -0.0062% p 0.6562, net +0.0036% p 0.8134
+   its power check: gain +0.9347% p 0.0001, net +0.9311% p 0.0001; rule for P1 met, G1 to G4 met
+   slope -0.001178 (-0.003238 to +0.001074), in units of its plant -0.08 (-0.23 to +0.08)
+   largest day BLE2018-508|20180910: 2813 cases (16%), slope without it in units of the plant -0.04
+     0 x its plant:  drawn: P1   0.0%, whole rule   0.0%  signs: P1   0.0%, whole rule   0.0%
+     1 x its plant:  drawn: P1  99.5%, whole rule  73.6%  signs: P1 100.0%, whole rule  98.9%
+   1.5 x its plant:  drawn: P1 100.0%, whole rule  96.6%  signs: P1 100.0%, whole rule 100.0%
+     2 x its plant:  drawn: P1 100.0%, whole rule  99.9%  signs: P1 100.0%, whole rule 100.0%
+     3 x its plant:  drawn: P1 100.0%, whole rule 100.0%  signs: P1 100.0%, whole rule 100.0%

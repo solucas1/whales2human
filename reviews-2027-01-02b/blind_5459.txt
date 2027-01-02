@@ -1,0 +1,24 @@
+recipient <- cue tag: dc marks, without stranger/noise, inside one minute | minutes of B with history, + A, + depth and gap | with a dc minute | without
+  sw19_241a <- sw19_241b: 2, 2, 2 | 1054, 974, 392 | 2 | 390
+  sw19_241b <- sw19_241a: 11, 11, 11 | 978, 966, 363 | 5 | 358
+  sw19_244a <- sw19_245a: 2, 2, 2 | 1733, 285, 140 | 0 | 140
+  sw19_245a <- sw19_244a: 24, 23, 23 | 580, 288, 136 | 6 | 130
+  sw19_255b <- sw19_255c: 24, 23, 23 | 834, 467, 223 | 8 | 215
+  sw19_255c <- sw19_255b: 47, 47, 47 | 468, 468, 222 | 16 | 206
+  sw19_259a <- sw19_259b: 1, 1, 1 | 236, 234, 150 | 1 | 149
+  sw19_259b <- sw19_259a: 5, 5, 5 | 1095, 235, 143 | 4 | 139
+all: 1769 forecasts, 42 with a dc minute (2.4%)
+mean of (flag - q)^2, weighted as the score: 0.0244; by encounter 0.0095 0.0208 0.0492 0.0180
+if B really moves E*s*(flag-q) metres, the update of 5 m saves (10 E - 25) times that, in m2:
+   E  5 m: 0.61
+   E 10 m: 1.83
+   E 20 m: 4.27
+   E 40 m: 9.15
+E  0 m: H 1776, C 1880 m2, 1% is 18.8, saved -0.56 (largest of 2000: +7.28); 1% under C 0.0%, gain in 3 of 4, none lost on 241 19.4%, better than reverse and always 49.6%, all but the rotation 0.0%, rotation p <= .05 7.5%, a rule without the 1% and without H and persistence (rotation, below C, 3 of 4, 241, reverse, always) 4.1%, retired (no gain, or two encounters lose) 77.5%, F below H 8.4%, 1% under H 5.0%
+E  5 m: H 1779, C 1877 m2, 1% is 18.8, saved +0.75 (largest of 2000: +7.82); 1% under C 0.0%, gain in 3 of 4, none lost on 241 35.1%, better than reverse and always 71.3%, all but the rotation 0.0%, rotation p <= .05 21.8%, a rule without the 1% and without H and persistence (rotation, below C, 3 of 4, 241, reverse, always) 14.0%, retired (no gain, or two encounters lose) 58.8%, F below H 11.2%, 1% under H 7.0%
+E 10 m: H 1774, C 1874 m2, 1% is 18.7, saved +1.93 (largest of 2000: +8.61); 1% under C 0.0%, gain in 3 of 4, none lost on 241 53.6%, better than reverse and always 86.0%, all but the rotation 0.0%, rotation p <= .05 40.8%, a rule without the 1% and without H and persistence (rotation, below C, 3 of 4, 241, reverse, always) 29.1%, retired (no gain, or two encounters lose) 39.1%, F below H 9.8%, 1% under H 6.2%
+E 20 m: H 1779, C 1877 m2, 1% is 18.8, saved +4.34 (largest of 2000: +12.01); 1% under C 0.0%, gain in 3 of 4, none lost on 241 83.8%, better than reverse and always 96.2%, all but the rotation 0.0%, rotation p <= .05 79.8%, a rule without the 1% and without H and persistence (rotation, below C, 3 of 4, 241, reverse, always) 68.2%, retired (no gain, or two encounters lose) 9.6%, F below H 11.2%, 1% under H 7.8%
+E 25 m: H 1788, C 1886 m2, 1% is 18.9, saved +5.61 (largest of 2000: +12.29); 1% under C 0.0%, gain in 3 of 4, none lost on 241 92.8%, better than reverse and always 97.7%, all but the rotation 0.0%, rotation p <= .05 92.7%, a rule without the 1% and without H and persistence (rotation, below C, 3 of 4, 241, reverse, always) 85.2%, retired (no gain, or two encounters lose) 3.4%, F below H 11.7%, 1% under H 7.3%
+E 30 m: H 1796, C 1896 m2, 1% is 19.0, saved +6.80 (largest of 2000: +13.46); 1% under C 0.0%, gain in 3 of 4, none lost on 241 96.2%, better than reverse and always 98.0%, all but the rotation 0.0%, rotation p <= .05 97.3%, a rule without the 1% and without H and persistence (rotation, below C, 3 of 4, 241, reverse, always) 92.5%, retired (no gain, or two encounters lose) 1.4%, F below H 11.3%, 1% under H 7.2%
+E 40 m: H 1814, C 1916 m2, 1% is 19.2, saved +9.37 (largest of 2000: +16.90); 1% under C 0.0%, gain in 3 of 4, none lost on 241 99.4%, better than reverse and always 98.8%, all but the rotation 0.0%, rotation p <= .05 100.0%, a rule without the 1% and without H and persistence (rotation, below C, 3 of 4, 241, reverse, always) 98.2%, retired (no gain, or two encounters lose) 0.1%, F below H 12.6%, 1% under H 8.0%
+E 60 m: H 1864, C 1973 m2, 1% is 19.7, saved +14.15 (largest of 2000: +22.73); 1% under C 0.5%, gain in 3 of 4, none lost on 241 100.0%, better than reverse and always 99.5%, all but the rotation 0.1%, rotation p <= .05 100.0%, a rule without the 1% and without H and persistence (rotation, below C, 3 of 4, 241, reverse, always) 99.5%, retired (no gain, or two encounters lose) 0.0%, F below H 11.6%, 1% under H 7.2%
