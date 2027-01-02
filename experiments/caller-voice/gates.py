@@ -69,7 +69,7 @@ def deep(folder):
         both = (O[:, 2] >= lim) & (O[:, 5] >= lim); d = abs(O[:, 1] - O[:, 4]) <= M.LIKE; print(f"uniq {lim}: both read {both.sum()}, of these the call's sign is positive where it matches {np.mean(O[both & d, 3] > 0):.2f} ({(both & d).sum()}), where not {np.mean(O[both & ~d, 3] > 0):.2f} ({(both & ~d).sum()})")
         for g in (False, True):
             k = both & ((O[:, 3] > 0) | (not g)); u = sorted(set(O[k, 0])); st = [abs(O[i, 1] - O[j, 4]) <= M.LIKE for i in np.flatnonzero(k) for j in np.flatnonzero(k) if O[i, 0] != O[j, 0]]; print(f"   {'with' if g else 'without'} the guard: {k.sum()} calls of {len(u)} encounters, match {d[k].mean():.2f}, by encounter {np.mean([d[k & (O[:, 0] == v)].mean() for v in u]):.2f}, strangers {np.mean(st):.2f}")
-    np.save(pathlib.Path(folder) / "deep-read.npy", O)
+    with open(pathlib.Path(__file__).parent / "deep-read.csv", "w") as f: f.write("encounter,call_voice,call_uniq,sign,line_voice,line_uniq,delay\n" + "".join(",".join(f"{v:.3f}" for v in o) + "\n" for o in O))
 
 
 if __name__ == "__main__": dict(lines=lines, deep=deep)[sys.argv[1]](sys.argv[2])

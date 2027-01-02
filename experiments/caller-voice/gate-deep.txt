@@ -1,0 +1,11 @@
+71 deep calls in 24 encounters; call read 0.58, own line read 0.39
+gate P, lines: sign at the voice positive in 0.54 of 28; surface echo upside down in 0.36
+uniq 1.3: both read 30, of these the call's sign is positive where it matches 0.44 (16), where not 0.50 (14)
+   without the guard: 30 calls of 12 encounters, match 0.53, by encounter 0.50, strangers 0.07
+   with the guard: 14 calls of 8 encounters, match 0.50, by encounter 0.56, strangers 0.07
+uniq 1.4: both read 22, of these the call's sign is positive where it matches 0.43 (14), where not 0.62 (8)
+   without the guard: 22 calls of 6 encounters, match 0.64, by encounter 0.70, strangers 0.04
+   with the guard: 11 calls of 6 encounters, match 0.55, by encounter 0.61, strangers 0.07
+uniq 1.5: both read 18, of these the call's sign is positive where it matches 0.46 (13), where not 0.80 (5)
+   without the guard: 18 calls of 6 encounters, match 0.72, by encounter 0.76, strangers 0.04
+   with the guard: 10 calls of 6 encounters, match 0.60, by encounter 0.67, strangers 0.07
