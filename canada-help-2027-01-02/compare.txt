@@ -1,0 +1,7 @@
+23 published 23 ours 22 same start
+last 22 middle 0.0000 s, largest 0.0026 s
+next 22 middle 0.0001 s, largest 0.0614 s
+others 20 middle 0.0004 s, largest 0.0143 s
+same n 21
+only published: ['1623801719.4'] only ours: ['1623798093.5']
+with another whale before (scored rows): published 21 ours 21

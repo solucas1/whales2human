@@ -1,0 +1,10 @@
+BACNH 201 files with a whale, 472 sets on 4 dates
+100 04:02
+200 04:05
+300 04:08
+400 04:11
+done, 1 errors, 420 with a whale-like row, 51 without
+
+real	14m12.361s
+user	36m31.745s
+sys	4m34.164s
