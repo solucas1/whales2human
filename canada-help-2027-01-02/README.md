@@ -21,3 +21,7 @@ python3 compare.py ../next-dive/cases-BACNH-2021.csv cases.csv     # compare.txt
 Why single clicks differ we do not know. The array was fitted on four dates here and on eight months there.
 
 Recordings: Ocean Networks Canada Society, Barkley Canyon, CC BY 4.0, [doi:10.34943/fcce9ecb-e0e2-47f9-ae0b-426302b06d67](https://doi.org/10.34943/fcce9ecb-e0e2-47f9-ae0b-426302b06d67) for one of the four hydrophones. Read through the documented interface with a personal key. No sound is stored here.
+
+## Clayoquot Slope, 16 random weeks of 2025 and 2026
+
+[`clayoquot`](clayoquot) holds the programs of another question of ours, stopped without a score. The first 16 lines of `weeks.txt` were read. [`pairs.py`](clayoquot/pairs.py) printed 144 pairs of tracks in 8 runs of dates on 14 dates. It prints no drift. The clicks are not kept, so the count cannot be printed again without reading the sound.

@@ -1,0 +1,14 @@
+2672 sets, 222 h, 1351 tracks, 132 of 8 min or more, 1329 starts, 99.6% fit
+silence rule, minutes | beginnings | with listener | listener cases | runs || the same at 14 dB or more
+few    0 |  1275   94  103   8 |   624   54   58   8 |
+few    1 |   528   42   44   7 |   281   25   27   6 |
+few    2 |   273   22   22   5 |   138   12   12   4 |
+few    5 |    97    8    8   4 |    51    5    5   4 |
+few   10 |    45    5    5   3 |    22    2    2   2 |
+few   15 |    22    1    1   1 |    14    1    1   1 |
+weak   0 |  1275   94  103   8 |   624   54   58   8 |
+weak   1 |  1019   76   82   8 |   498   40   42   8 |
+weak   2 |   747   60   64   7 |   373   34   35   7 |
+weak   5 |   361   24   26   6 |   179   14   15   6 |
+weak  10 |   212   13   13   5 |   101    8    8   5 |
+weak  15 |   141    8    8   4 |    68    4    4   3 |
