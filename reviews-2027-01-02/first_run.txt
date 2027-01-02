@@ -1,0 +1,39 @@
+cue list, 29 encounters | cues a study | mean score | t-test p <= .05
+W1, all cues | 5875.1 | +0.0028 | 4.1%
+W1, first cues of runs (240 s) | 856.5 | +0.0451 | 20.1%
+   of the first run of each hunt | 366.6 | +0.1134 | 59.3%
+   of later runs | 489.9 | -0.0152 | 4.7%
+W1, first cues of runs (120 s) | 1472.3 | +0.0217 | 10.7%
+   first runs that land 0 to 2 min after the listener's hunt began | 27.3 | +0.0611 | 1.8%
+   first runs that land 2 to 8 min after the listener's hunt began | 196.8 | +0.1754 | 68.7%
+   first runs that land 8 to 20 min after the listener's hunt began | 102.1 | +0.0642 | 6.7%
+   later runs that land 8 to 20 min after the listener's hunt began | 115.2 | +0.0501 | 5.4%
+   first runs that land 20 to the end min after the listener's hunt began | 39.5 | -0.0715 | 5.3%
+   later runs that land 20 to the end min after the listener's hunt began | 369.7 | -0.0637 | 10.7%
+land 2 to 8 min after the start: 15% of all cues, 24% of first cues
+
+cue minus the same minute of the listener's other hunts (cues that have such a minute)
+first cues (240 s), cue | 811.8 | +0.0486 | 21.9%
+first cues (240 s), other hunts | 811.8 | +0.0472 | 75.4%
+first cues (240 s), difference | 811.8 | +0.0015 | 4.5%
+   of the first run of each hunt, cue | 364.9 | +0.1141 | 59.8%
+   of the first run of each hunt, other hunts | 364.9 | +0.1142 | 99.9%
+   of the first run of each hunt, difference | 364.9 | -0.0000 | 4.3%
+   of later runs, cue | 446.9 | -0.0172 | 5.0%
+   of later runs, other hunts | 446.9 | -0.0301 | 20.6%
+   of later runs, difference | 446.9 | +0.0128 | 4.3%
+
+by the clock (W0)
+W0, the first buzz of each hunt of the stranger | 324.3 | -0.0037 | 4.1%
+
+the listener alone: every fifth second of its own hunts, mean score by minutes since the hunt began
+0 to 2 min: +0.0477
+2 to 4 min: +0.1894
+4 to 6 min: +0.1903
+6 to 8 min: +0.2056
+8 to 10 min: +0.0746
+10 to 15 min: +0.0388
+15 to 20 min: +0.0131
+20 to 30 min: -0.0599
+30 to 60 min: -0.0692
+60 to the end min: -0.1013

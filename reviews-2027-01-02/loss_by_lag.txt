@@ -1,0 +1,7 @@
+2400 plants near, 2400 local, local pairs kept 0.682, near 0.631, K 0.925
+  lag 0.05 to 0.15 s: 219 plants, K 0.837 · on the tags 128 pairs, 2.89 times the rate 3 to 10 s apart
+  lag 0.15 to 0.30 s: 370 plants, K 0.820 · on the tags 139 pairs, 2.09 times the rate 3 to 10 s apart
+  lag 0.30 to 0.50 s: 515 plants, K 0.942 · on the tags 156 pairs, 1.76 times the rate 3 to 10 s apart
+  lag 0.50 to 0.75 s: 566 plants, K 0.964 · on the tags 150 pairs, 1.35 times the rate 3 to 10 s apart
+  lag 0.75 to 1.00 s: 730 plants, K 0.964 · on the tags 92 pairs, 0.83 times the rate 3 to 10 s apart
+K with even lags 0.923, with the lags of the tags 0.904
